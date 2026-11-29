@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=nLUlN4_c8iY",
+      "platform": "youtube",
+      "group": "Rainmatter Foundation",
+      "sourceName": "The Climate Brief (YouTube)",
+      "title": "COP31 Explained: Why the World Couldn't Agree on Fossil Fuels",
+      "link": "https://www.youtube.com/watch?v=nLUlN4_c8iY",
+      "published": "2026-11-29T12:30:32.000Z",
+      "summary": "The UN’s international climate meeting - COP31 happened last week in Turkey and the outcomes have left a lot of unanswered questions. From conversations over fossil fuels to carbon capture, this year’s COP has some of the most pressing issues of the climate crisis on the table. As the world is set to cross the 1.5 degrees limit, this year’s COP has been more important than ever. So why didn’t a deal end up happening? \n\nIn this episode, we dive into what happened at the COP31, what was left unplanned and what was the actual impact.\n\n0:00 - Introduction\n0:37 - Chapter 1: What Couldn't Countries Agree On\n4:29 - Chapter 2: What Moved Forward?\n\n#cop #cop31 #turkey #climatenews #climatechange #cl…",
+      "thumbnail": "https://i3.ytimg.com/vi/nLUlN4_c8iY/hqdefault.jpg",
+      "firstSeen": "2026-11-29T14:29:58.497Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/VoX2sZ8ZnVk",
+      "platform": "youtube",
+      "group": "Rainmatter Foundation",
+      "sourceName": "The Climate Brief (YouTube)",
+      "title": "The Climate Cost of EVERY TYPE Of Airplane Seat!",
+      "link": "https://www.youtube.com/shorts/VoX2sZ8ZnVk",
+      "published": "2026-11-29T12:30:10.000Z",
+      "summary": "Watch the full video on our channel!\n\n#transport #publictransport #modesoftransport #theclimatecrisis #climateaction #climatecrisis #transportation #trains #indiantrains #emissions #transportemissions #indianews #bestinindia #theclimatebrief",
+      "thumbnail": "https://i3.ytimg.com/vi/VoX2sZ8ZnVk/hqdefault.jpg",
+      "firstSeen": "2026-11-29T14:29:58.497Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=wP70LJpKldw",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "The Fortnightly Show Ep. 4: Gold & Silver Crash: Is the Worst Over? Banks Take the Lead",
+      "link": "https://www.youtube.com/watch?v=wP70LJpKldw",
+      "published": "2026-11-29T10:42:57.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPIXG\n\nWelcome to the fourth episode of The Fortnightly Show, a series where we bring together market experts every two weeks to discuss markets, the economy, macroeconomics, geopolitics, and technicals, and how they all fit together.\n\nIn this episode, we are joined by Amit Kumar Gupta (SEBI Registered Research Analyst – INH100009327) and Nooresh Merani (SEBI Registered Research Analyst – INH000008075), with Sandeep Rao (SEBI Registered Research Analyst – INH000013059) as the host.\n\nWe discuss the latest…",
+      "thumbnail": "https://i4.ytimg.com/vi/wP70LJpKldw/hqdefault.jpg",
+      "firstSeen": "2026-11-29T14:25:51.723Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=HWFAS1Lwff0",
       "platform": "youtube",
       "group": "Markets",
@@ -24171,11 +24207,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-17T14:50:37.953Z",
-      "added": 6,
-      "errors": 3
-    },
-    {
       "at": "2026-11-17T17:56:10.570Z",
       "added": 2,
       "errors": 3
@@ -24469,6 +24500,11 @@
       "at": "2026-11-29T09:48:26.614Z",
       "added": 1,
       "errors": 3
+    },
+    {
+      "at": "2026-11-29T14:33:28.109Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -24593,5 +24629,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-11-29T09:48:26.614Z"
+  "lastRun": "2026-11-29T14:33:28.109Z"
 }
