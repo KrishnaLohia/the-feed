@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=HWFAS1Lwff0",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Weekly Tidbits Hindi: 29th Nov | GAIL, Motorola, PSU Banks & OpenAI",
+      "link": "https://www.youtube.com/watch?v=HWFAS1Lwff0",
+      "published": "2026-11-29T03:30:11.000Z",
+      "summary": "Welcome to Weekly Tidbits by Markets by Zerodha! This week, we cover 11 important developments across Company, Industry, Economy and Global (CIEG) segments.\n\nFrom GAIL's planned entry into the data centre business and Motorola's premium smartphone push to improving public sector bank asset quality and India's growing power sector investment opportunity, here's what happened across markets and industries this week.\n\n00:00 Intro\nC – Company\n00:36 GAIL plans to enter the data centre business with a 5 MW facility in Faridabad.\n01:28 Motorola aims to become India's third-largest smartphone brand by expanding its premium portfolio.\n02:16 Urban Company enters the residential AC market with two new…",
+      "thumbnail": "https://i1.ytimg.com/vi/HWFAS1Lwff0/hqdefault.jpg",
+      "firstSeen": "2026-11-29T09:40:36.446Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=RoXUn07oUfQ",
       "platform": "youtube",
       "group": "Markets",
@@ -24159,11 +24171,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-17T10:03:44.839Z",
-      "added": 3,
-      "errors": 3
-    },
-    {
       "at": "2026-11-17T14:50:37.953Z",
       "added": 6,
       "errors": 3
@@ -24457,6 +24464,11 @@
       "at": "2026-11-28T22:20:01.393Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-11-29T09:48:26.614Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -24581,5 +24593,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-11-28T22:20:01.393Z"
+  "lastRun": "2026-11-29T09:48:26.614Z"
 }
