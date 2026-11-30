@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=IQTdKX7Tmvw",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "NIFTY Expiry & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 01 December 2026, Tuesday",
+      "link": "https://www.youtube.com/watch?v=IQTdKX7Tmvw",
+      "published": "2026-11-30T16:11:55.000Z",
+      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
+      "thumbnail": "https://i2.ytimg.com/vi/IQTdKX7Tmvw/hqdefault.jpg",
+      "firstSeen": "2026-11-30T17:13:46.661Z"
+    },
+    {
+      "id": "https://aftermarketreport.zerodha.com/p/a-november-to-remember-as-nifty-turns",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Aftermarket Report",
+      "title": "A November to remember as Nifty turns positive for the year",
+      "link": "https://aftermarketreport.zerodha.com/p/a-november-to-remember-as-nifty-turns",
+      "published": "2026-11-30T15:07:41.000Z",
+      "summary": "Welcome to Aftermarket Report, a newsletter where we do a quick daily wrap-up of what happened in the markets, both in India and globally. Markets Today Nifty opened with a 179-point gap-up at 25,786, tracking stable global cues after a turbulent month, along with strong domestic momentum. The index initially climbed towards 25,860 before witnessing a brief bout of selling pressure, slipping towards 25,750 shortly after 10 AM. However, buying interest returned, helping the index gradually recover towards 25,900 by the end of the first half. The second half saw sustained buying momentum, with Nifty climbing towards 25,950 around 1:15 PM before consolidating in a narrow range. Despite a minor…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!Ciyv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1388c67-fbdf-4036-b1b2-08f28a720194_1456x971.webp",
+      "firstSeen": "2026-11-30T17:11:55.970Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/ZIzLCPeCNQw",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "Why Taking a Break Can Make You a Better Trader | Innerworth Ep. 48",
+      "link": "https://www.youtube.com/shorts/ZIzLCPeCNQw",
+      "published": "2026-11-30T14:30:07.000Z",
+      "summary": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ZIzLCPeCNQw/hqdefault.jpg",
+      "firstSeen": "2026-11-30T17:11:54.870Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/Za0_RwJblrg",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Weekly roundup ft. Sahithi",
+      "link": "https://www.youtube.com/shorts/Za0_RwJblrg",
+      "published": "2026-11-30T13:30:17.000Z",
+      "summary": "From 84% of India’s gold now sitting at home to potential 25% US tariffs on Indian goods and a game-changing twice-a-year HIV prevention shot from Hetero, here are three stories you might have missed this week. 👇\n\n[RBI, gold, tariffs, pharma, India, economy]",
+      "thumbnail": "https://i3.ytimg.com/vi/Za0_RwJblrg/hqdefault.jpg",
+      "firstSeen": "2026-11-30T17:11:54.474Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/eBMPxhQzoQU",
+      "platform": "youtube",
+      "group": "Varsity",
+      "sourceName": "Varsity by Zerodha (YouTube)",
+      "title": "If you lose your job, how long can you survive? #varsity #zerodha #shorts #salary #job #layoffs",
+      "link": "https://www.youtube.com/shorts/eBMPxhQzoQU",
+      "published": "2026-11-30T13:30:12.000Z",
+      "summary": "",
+      "thumbnail": "https://i2.ytimg.com/vi/eBMPxhQzoQU/hqdefault.jpg",
+      "firstSeen": "2026-11-30T17:13:10.213Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/QYF2Yvw8JiM",
+      "platform": "youtube",
+      "group": "Rainmatter Foundation",
+      "sourceName": "The Climate Brief (YouTube)",
+      "title": "Did COP31 Go WRONG?",
+      "link": "https://www.youtube.com/shorts/QYF2Yvw8JiM",
+      "published": "2026-11-30T12:51:37.000Z",
+      "summary": "Watch the full video on our channel!\n\n#cop #cop31 #turkey #climatenews #climatechange #climatecrisis #climateconvention #un #unitednations #indianews #bestinindia #fossilfuels #climategoals #globalwarming",
+      "thumbnail": "https://i2.ytimg.com/vi/QYF2Yvw8JiM/hqdefault.jpg",
+      "firstSeen": "2026-11-30T17:16:12.853Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=ljfg4eE_Q1w",
       "platform": "youtube",
       "group": "Markets",
@@ -24243,11 +24315,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-18T14:29:17.518Z",
-      "added": 4,
-      "errors": 3
-    },
-    {
       "at": "2026-11-18T17:36:07.533Z",
       "added": 2,
       "errors": 3
@@ -24541,6 +24608,11 @@
       "at": "2026-11-30T10:58:26.284Z",
       "added": 3,
       "errors": 3
+    },
+    {
+      "at": "2026-11-30T17:19:50.195Z",
+      "added": 6,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -24665,5 +24737,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-11-30T10:58:26.284Z"
+  "lastRun": "2026-11-30T17:19:50.195Z"
 }
