@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=FTi7Jz8hwnw",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Can India's carmakers protect their profit margins? | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=FTi7Jz8hwnw",
+      "published": "2026-12-01T02:30:34.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nIndian Car Sales Are Rising, But Are Carmakers Making Enough Profit?\nIndia's automobile industry is witnessing strong growth after the GST cut made cars more affordable. Carmakers dispatched a record 13.6 lakh passenger vehicles between July and September, up 31% year-on-year. However, rising raw material costs and limited price hikes are putting pressure on their operating margins.\nThe story also looks at how government incentives under the Production Linked Incentive (PLI) scheme are supporting car…",
+      "thumbnail": "https://i3.ytimg.com/vi/FTi7Jz8hwnw/hqdefault.jpg",
+      "firstSeen": "2026-12-01T05:59:24.744Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/is-cokes-largest-indian-bottler-losing",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "Is Coke’s largest Indian bottler losing its fizz?",
+      "link": "https://thedailybrief.zerodha.com/p/is-cokes-largest-indian-bottler-losing",
+      "published": "2026-12-01T02:14:00.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. Is Coke’s largest Indian bottler losing its fizz? Coca-Cola is taking its largest Indian bottler, Hindustan Coca-Cola Beverages (HCCB), public via an offer-for-sale IPO—reportedly seeki…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!Khtx!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f727856-ef9a-4689-9946-041cbeb7ff9e_1536x1024.png",
+      "firstSeen": "2026-12-01T05:59:25.039Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=hCOgtsuZYbI",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Coca-Cola’s largest Indian bottler goes public | Gold loans as gold falls | The Daily Brief #601",
+      "link": "https://www.youtube.com/watch?v=hCOgtsuZYbI",
+      "published": "2026-12-01T01:30:21.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n\nStory 1: Is Coke’s largest Indian bottler losing its fizz?\n\nHindustan Coca-Cola Beverages (HCCB), Coca-Cola’s largest bottling partner in India, is heading for an IPO. But despite its strong brands and distribution network, the company faces shrinking profits, idle factory capacity and rising competition. We examine its business model, its relationship with Coca…",
+      "thumbnail": "https://i1.ytimg.com/vi/hCOgtsuZYbI/hqdefault.jpg",
+      "firstSeen": "2026-12-01T05:59:24.634Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=IQTdKX7Tmvw",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -24315,11 +24351,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-18T22:47:22.603Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-11-19T09:49:15.677Z",
       "added": 7,
       "errors": 0
@@ -24613,6 +24644,11 @@
       "at": "2026-12-01T01:15:48.632Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-01T06:07:06.874Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -24737,5 +24773,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-01T01:15:48.632Z"
+  "lastRun": "2026-12-01T06:07:06.874Z"
 }
