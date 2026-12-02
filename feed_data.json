@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=Z_5tulDohUw",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Sagar Defence: Understanding its ₹3,412 crore IPO | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=Z_5tulDohUw",
+      "published": "2026-12-02T02:30:11.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nSagar Defence Engineering: Understanding Its IPO and Business\nSagar Defence Engineering is bringing a ₹3,412 crore IPO as demand for unmanned defence systems grows. The company makes autonomous boats, underwater vehicles, drones and ground robots, with its proprietary GENISYS software connecting these platforms.\nIts financials look promising, with revenue growing more than six times between FY24 and FY26 and an EBITDA margin of 47.5%. However, there are some important concerns. Nearly 97% of its FY26…",
+      "thumbnail": "https://i3.ytimg.com/vi/Z_5tulDohUw/hqdefault.jpg",
+      "firstSeen": "2026-12-02T06:02:29.410Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/how-paytm-learnt-to-make-money",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "How Paytm learnt to make money",
+      "link": "https://thedailybrief.zerodha.com/p/how-paytm-learnt-to-make-money",
+      "published": "2026-12-02T01:57:38.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. How Paytm learnt to make money After losing thousands of crores annually and falling to an all-time low of ₹318 following the RBI’s 2024 restrictions on Paytm Payments Bank, Paytm poste…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!ZpAI!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39871494-180c-4de5-9e2a-495d566e3e04_1456x971.webp",
+      "firstSeen": "2026-12-02T06:02:29.723Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=bP7JSsE3_uc",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "How PayTM found its way back? | Do patents help India make new drugs? | The Daily Brief #602",
+      "link": "https://www.youtube.com/watch?v=bP7JSsE3_uc",
+      "published": "2026-12-02T01:30:28.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n\n1. How Paytm Found Its Way Back to Profitability\nPaytm has made a remarkable turnaround, reporting its first-ever annual profit in FY26 despite earning less revenue than it did before its RBI crisis. The company has shifted its focus from acquiring app users to building relationships with merchants through payment devices, lending and financial services. This st…",
+      "thumbnail": "https://i3.ytimg.com/vi/bP7JSsE3_uc/hqdefault.jpg",
+      "firstSeen": "2026-12-02T06:02:28.991Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=ItkGNW0MPoA",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -24399,11 +24435,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-19T17:42:19.899Z",
-      "added": 1,
-      "errors": 3
-    },
-    {
       "at": "2026-11-19T20:05:44.290Z",
       "added": 0,
       "errors": 3
@@ -24697,6 +24728,11 @@
       "at": "2026-12-02T00:12:20.080Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-02T06:10:23.094Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -24821,5 +24857,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-02T00:12:20.080Z"
+  "lastRun": "2026-12-02T06:10:23.094Z"
 }
