@@ -7,10 +7,58 @@
       "sourceName": "Zerodha Online (YouTube)",
       "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 03 December 2026, Thursday",
       "link": "https://www.youtube.com/watch?v=p0YLCFDV-eQ",
-      "published": "2026-12-02T12:52:46.000Z",
+      "published": "2026-12-02T17:22:07.000Z",
       "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
       "thumbnail": "https://i1.ytimg.com/vi/p0YLCFDV-eQ/hqdefault.jpg",
       "firstSeen": "2026-12-02T13:13:30.440Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=qSivUdBD0r0",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "How to Spot a Bad Backtest (Before You Risk Real Money)",
+      "link": "https://www.youtube.com/watch?v=qSivUdBD0r0",
+      "published": "2026-12-02T14:41:40.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPIXG\n\nI’m your host, Sandeep Rao (SEBI Registered Research Analyst - INH000013059).\n\nIn this episode, we explore how to read a trading strategy’s backtest and why impressive numbers on YouTube thumbnails can be misleading. We look at why a strategy showing thousands of points in profits may not necessarily have a real edge, and why the total points alone don’t tell you much about its performance.\n\nWe also examine how transaction costs and slippage can eat into backtest returns, why the number of trades m…",
+      "thumbnail": "https://i2.ytimg.com/vi/qSivUdBD0r0/hqdefault.jpg",
+      "firstSeen": "2026-12-02T23:37:47.667Z"
+    },
+    {
+      "id": "https://aftermarketreport.zerodha.com/p/spike-in-oil-prices-and-recovery",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Aftermarket Report",
+      "title": "Spike in oil prices and recovery in AI stocks derail Nifty’s momentum; closes below 25,700",
+      "link": "https://aftermarketreport.zerodha.com/p/spike-in-oil-prices-and-recovery",
+      "published": "2026-12-02T14:10:45.000Z",
+      "summary": "Welcome to Aftermarket Report, a newsletter where we do a quick daily wrap-up of what happened in the markets, both in India and globally. Markets Today Nifty opened with a 92-point gap-down at 25,801, as oil prices spiked over 5% overnight, coupled with renewed weakness in the rupee, which slipped past ₹93 against the US dollar. Selling pressure intensified in the opening minutes, dragging the index towards 25,650 before it gradually drifted lower to 25,560 around 10:45 AM. Despite a brief recovery towards 25,620, the index slipped further to an intraday low near 25,535 around noon. The second half saw some buying interest emerge, helping the index recover towards 25,650 by 1:15 PM. Howeve…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!P0bi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a365a01-cfcd-4339-aed3-224654c44fb8_1456x971.webp",
+      "firstSeen": "2026-12-02T23:37:48.310Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/buQv5Vs105o",
+      "platform": "youtube",
+      "group": "Varsity",
+      "sourceName": "Varsity by Zerodha (YouTube)",
+      "title": "What if AI could help you track everything? (Expenses, Portfolio, Goals etc.) #varsity #zerodha",
+      "link": "https://www.youtube.com/shorts/buQv5Vs105o",
+      "published": "2026-12-02T13:30:02.000Z",
+      "summary": "",
+      "thumbnail": "https://i3.ytimg.com/vi/buQv5Vs105o/hqdefault.jpg",
+      "firstSeen": "2026-12-02T23:38:59.685Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/F8a1eEU2EDE",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "Gary Antonacci on What is the Global Equities Momentum(GEM) Strategy",
+      "link": "https://www.youtube.com/shorts/F8a1eEU2EDE",
+      "published": "2026-12-02T13:14:11.000Z",
+      "summary": "",
+      "thumbnail": "https://i3.ytimg.com/vi/F8a1eEU2EDE/hqdefault.jpg",
+      "firstSeen": "2026-12-02T23:37:47.667Z"
     },
     {
       "id": "https://thechatter.zerodha.com/p/the-chatter-rbi-sebi-tata-steel-marico",
@@ -24507,11 +24555,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-20T09:36:43.006Z",
-      "added": 3,
-      "errors": 3
-    },
-    {
       "at": "2026-11-20T14:19:04.301Z",
       "added": 5,
       "errors": 3
@@ -24805,6 +24848,11 @@
       "at": "2026-12-02T13:19:22.048Z",
       "added": 6,
       "errors": 3
+    },
+    {
+      "at": "2026-12-02T23:45:25.491Z",
+      "added": 4,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -24929,5 +24977,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-02T13:19:22.048Z"
+  "lastRun": "2026-12-02T23:45:25.491Z"
 }
