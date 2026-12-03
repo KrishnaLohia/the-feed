@@ -49,11 +49,23 @@
       "firstSeen": "2026-12-02T13:13:30.440Z"
     },
     {
+      "id": "https://inthemoneybyzerodha.substack.com/p/rsi-the-indicator-most-traders-misunderstand",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "In the Money (Substack)",
+      "title": "RSI: The Indicator Most Traders Misunderstand",
+      "link": "https://inthemoneybyzerodha.substack.com/p/rsi-the-indicator-most-traders-misunderstand",
+      "published": "2026-12-02T14:54:20.000Z",
+      "summary": "Welcome to the Midweek edition of The Long and the Short — a show where you can expect an honest take on trading, something you won’t hear elsewhere. If you’ve been in the trading space for a while, and if you’ve spent any time looking at indicators, it’s hard to miss something like the RSI. The Relative Strength Index. And as with most things in technical trading, there are camps. There are people who swear by it, and there are people who more or less reject it. But whichever camp you’re in, I think it’s fair to say that after the moving average, the RSI is perhaps the most widely used indicator in markets. This is the third edition of “The Story of the Indicators,” where we take some of t…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!m2k_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F888349ae-e77c-4cee-80ee-2d8a898bd5e1_990x552.png",
+      "firstSeen": "2026-12-03T10:33:26.379Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=qSivUdBD0r0",
       "platform": "youtube",
       "group": "Markets",
       "sourceName": "In The Money (YouTube)",
-      "title": "How to Spot a Bad Backtest (Before You Risk Real Money)",
+      "title": "How to Spot a Bad Backtest (Before You Risk Real Money) | In The Money by Zerodha",
       "link": "https://www.youtube.com/watch?v=qSivUdBD0r0",
       "published": "2026-12-02T14:41:40.000Z",
       "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPIXG\n\nI’m your host, Sandeep Rao (SEBI Registered Research Analyst - INH000013059).\n\nIn this episode, we explore how to read a trading strategy’s backtest and why impressive numbers on YouTube thumbnails can be misleading. We look at why a strategy showing thousands of points in profits may not necessarily have a real edge, and why the total points alone don’t tell you much about its performance.\n\nWe also examine how transaction costs and slippage can eat into backtest returns, why the number of trades m…",
@@ -95,6 +107,18 @@
       "summary": "",
       "thumbnail": "https://i3.ytimg.com/vi/F8a1eEU2EDE/hqdefault.jpg",
       "firstSeen": "2026-12-02T23:37:47.667Z"
+    },
+    {
+      "id": "https://subtextbyzerodha.substack.com/p/a-lesser-known-history-of-indian",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Subtext (Substack)",
+      "title": "A myth-busting history of Indian trade",
+      "link": "https://subtextbyzerodha.substack.com/p/a-lesser-known-history-of-indian",
+      "published": "2026-12-02T12:46:57.000Z",
+      "summary": "Hi folks. I’m Pranav , and lately, I’ve been really interested in reading up about the economic history of India in the 1900s. The standard story we tell ourselves about India’s economic history has a clean dividing line at 1991. Before liberalisation, Indian business was locked inside the domestic market behind tariff walls and import licences; after 1991, India finally stepped out into the world and began trying to integrate with Asian supply chains. The archival record tells a much stranger story. Indian industrialisation in the nineteenth century actually began as an export business aimed at China, Japan, and Southeast Asia. In 1900, India’s installed cotton textile capacity was three t…",
+      "thumbnail": "",
+      "firstSeen": "2026-12-03T10:33:26.439Z"
     },
     {
       "id": "https://thechatter.zerodha.com/p/the-chatter-rbi-sebi-tata-steel-marico",
@@ -361,6 +385,18 @@
       "firstSeen": "2026-11-30T10:50:47.647Z"
     },
     {
+      "id": "https://inthemoneybyzerodha.substack.com/p/the-fortnightly-show-gold-and-silver",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "In the Money (Substack)",
+      "title": "The Fortnightly Show | Gold & Silver Crash: Is the worst over? Banks take the lead",
+      "link": "https://inthemoneybyzerodha.substack.com/p/the-fortnightly-show-gold-and-silver",
+      "published": "2026-11-30T02:29:37.000Z",
+      "summary": "Welcome to the latest edition of The Fortnightly Show, a new series where we bring together market experts every two weeks to discuss markets, the economy, macroeconomics, geopolitics, and technicals — and how they all fit together. In this edition, we are joined by Amit Kumar Gupta (SEBI Registered Research Analyst – INH100009327) and Nooresh Merani (SEBI Registered Research Analyst – INH000008075), with Sandeep Rao (SEBI Registered Research Analyst – INH000013059) as the host. We discuss the latest developments in US-India trade talks, the potential impact of upcoming RBI and US Fed interest rate decisions, and the sharp correction in gold and silver following massive investor inflows int…",
+      "thumbnail": "",
+      "firstSeen": "2026-12-03T10:33:26.379Z"
+    },
+    {
       "id": "https://thedailybrief.zerodha.com/p/where-does-your-20-for-bottled-water",
       "platform": "substack",
       "group": "Markets",
@@ -383,6 +419,18 @@
       "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\nStory 1: The economics of bottled water\nA ₹20 bottle of water may look like a simple product, but there's a lot more to its business than just water. From purification and packaging to distribution and brand value, we look at where the money goes and why companies like Bisleri face intense competition despite their strong market presence. We also examine the rece…",
       "thumbnail": "https://i3.ytimg.com/vi/vdKR74hY-cg/hqdefault.jpg",
       "firstSeen": "2026-11-30T10:50:47.439Z"
+    },
+    {
+      "id": "https://inthemoneybyzerodha.substack.com/p/weekly-market-metrics-is-nifty-getting",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "In the Money (Substack)",
+      "title": "Weekly Market Metrics | Is Nifty Getting Ready for Another Rally?",
+      "link": "https://inthemoneybyzerodha.substack.com/p/weekly-market-metrics-is-nifty-getting",
+      "published": "2026-11-29T14:53:22.000Z",
+      "summary": "Welcome to Weekly Market Metrics. I’m Sandeep Rao. We are in Week 48 of 2026 — just a little over a month left in the year. Last week, we spoke about the AI story looking shaky overseas while Indian markets continued to attract foreign money. Well, this week brought another twist. Jensen Huang is back as Nvidia’s CEO , and the stock jumped around 37% on Monday following his return. Quite a comeback. Whether that brings lasting confidence back to the AI trade is something we’ll have to watch. Back home, NIFTY closed this week at 25,607 , down 0.75% for the week. And foreign investors have continued buying. On Thursday alone, they bought around ₹5,800 crore worth of Indian equities, while dom…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!wMvO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbd41c2a-ba5f-42e8-958f-0d371c13041d_1176x579.png",
+      "firstSeen": "2026-12-03T10:33:26.379Z"
     },
     {
       "id": "https://www.youtube.com/watch?v=nLUlN4_c8iY",
@@ -24591,11 +24639,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-20T17:17:20.386Z",
-      "added": 2,
-      "errors": 3
-    },
-    {
       "at": "2026-11-20T19:45:37.299Z",
       "added": 0,
       "errors": 3
@@ -24889,6 +24932,11 @@
       "at": "2026-12-03T05:29:02.421Z",
       "added": 3,
       "errors": 3
+    },
+    {
+      "at": "2026-12-03T10:41:03.259Z",
+      "added": 4,
+      "errors": 0
     }
   ],
   "directSources": [
@@ -25013,5 +25061,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-03T05:29:02.421Z"
+  "lastRun": "2026-12-03T10:41:03.259Z"
 }
