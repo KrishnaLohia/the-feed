@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=lKDZ8kR6q6Y",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "The business of bottled water - How does Bisleri make money? | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=lKDZ8kR6q6Y",
+      "published": "2026-12-03T02:30:10.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nThe Economics of Bottled Water: What Goes Into a ₹20 Bottle?\nThe bottled water business may look simple, but the economics behind it are far more complicated. While the cost of purifying water is relatively low, packaging, transportation, distribution and brand-building account for a much larger share of the final price.\nWe explore how companies like Bisleri make money, why their profit margins remain thin despite growing revenues, and how rising packaging costs and competition from Reliance are chan…",
+      "thumbnail": "https://i1.ytimg.com/vi/lKDZ8kR6q6Y/hqdefault.jpg",
+      "firstSeen": "2026-12-03T05:21:07.347Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/why-does-india-want-10000-gi-tags",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "Why does India want 10,000 GI tags?",
+      "link": "https://thedailybrief.zerodha.com/p/why-does-india-want-10000-gi-tags",
+      "published": "2026-12-03T01:55:54.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. Why does India want 10,000 GI tags? India has set an ambitious target to expand its Geographical Indication (GI) tally from roughly 790 registered products to 10,000 by 2030, aiming to…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!KjeK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d3b6ee6-fd45-4581-becb-9c36c00d0dd0_1536x1024.png",
+      "firstSeen": "2026-12-03T05:21:07.732Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=fW7YHhjjKkk",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Why India wants 10,000 GI tags | Why did autos go electric first? | The Daily Brief #602",
+      "link": "https://www.youtube.com/watch?v=fW7YHhjjKkk",
+      "published": "2026-12-03T01:30:33.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n\n1. Why does India want 10,000 GI tags?\nIndia wants to increase the number of Geographical Indication (GI) tags to 10,000 by 2030. These tags protect products associated with specific regions, such as Alphonso mangoes, Darjeeling tea and Banarasi sarees, from being misused by producers elsewhere.\nThe story explores how GI tags work, how they can help farmers and…",
+      "thumbnail": "https://i3.ytimg.com/vi/fW7YHhjjKkk/hqdefault.jpg",
+      "firstSeen": "2026-12-03T05:21:06.772Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=p0YLCFDV-eQ",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -149,7 +185,7 @@
       "platform": "youtube",
       "group": "Markets",
       "sourceName": "Markets by Zerodha (YouTube)",
-      "title": "How PayTM found its way back? | Do patents help India make new drugs? | The Daily Brief #602",
+      "title": "How PayTM found its way back? | Do patents help India make new drugs? | The Daily Brief #601",
       "link": "https://www.youtube.com/watch?v=bP7JSsE3_uc",
       "published": "2026-12-02T01:30:28.000Z",
       "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n\n1. How Paytm Found Its Way Back to Profitability\nPaytm has made a remarkable turnaround, reporting its first-ever annual profit in FY26 despite earning less revenue than it did before its RBI crisis. The company has shifted its focus from acquiring app users to building relationships with merchants through payment devices, lending and financial services. This st…",
@@ -24555,11 +24591,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-20T14:19:04.301Z",
-      "added": 5,
-      "errors": 3
-    },
-    {
       "at": "2026-11-20T17:17:20.386Z",
       "added": 2,
       "errors": 3
@@ -24853,6 +24884,11 @@
       "at": "2026-12-02T23:45:25.491Z",
       "added": 4,
       "errors": 3
+    },
+    {
+      "at": "2026-12-03T05:29:02.421Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -24977,5 +25013,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-02T23:45:25.491Z"
+  "lastRun": "2026-12-03T05:29:02.421Z"
 }
