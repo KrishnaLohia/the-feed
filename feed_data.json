@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=6MK9NnM34eI",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 04 December 2026, Friday",
+      "link": "https://www.youtube.com/watch?v=6MK9NnM34eI",
+      "published": "2026-12-03T13:53:27.000Z",
+      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
+      "thumbnail": "https://i3.ytimg.com/vi/6MK9NnM34eI/hqdefault.jpg",
+      "firstSeen": "2026-12-03T14:33:14.192Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/PpFCzKmLeAA",
+      "platform": "youtube",
+      "group": "Rainmatter",
+      "sourceName": "Rainmatter (YouTube)",
+      "title": "Venture debt is all about timing. Here’s when Vinod Murali (Alteria Capital) says to avoid it.",
+      "link": "https://www.youtube.com/shorts/PpFCzKmLeAA",
+      "published": "2026-12-03T12:29:41.000Z",
+      "summary": "",
+      "thumbnail": "https://i1.ytimg.com/vi/PpFCzKmLeAA/hqdefault.jpg",
+      "firstSeen": "2026-12-03T14:35:00.107Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/QKaEoqg0xds",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Subtext (YouTube)",
+      "title": "Swadeshi movement was not just anti-British but anti-Japan too",
+      "link": "https://www.youtube.com/shorts/QKaEoqg0xds",
+      "published": "2026-12-03T12:28:50.000Z",
+      "summary": "Even Mahatma Gandhi noted that from an economic standpoint, India's biggest competition was not just Britain, but Japan. Starting in the 1890s, Indian cotton textile exports to Asia began facing tough competition, pushing local textile mills to rely much more on the domestic market.\n\nAs foreign competition grew, the Swadeshi movement created a strong alignment of interests between politics and local business. Whether or not industrialists directly sparked it, the movement ended up helping protect the Indian market from outside competition. Did you know Japan played such a big role in India's early textile history?\n\n[Swadeshi movement, Indian economic history, Cotton textile industry, Indian…",
+      "thumbnail": "https://i2.ytimg.com/vi/QKaEoqg0xds/hqdefault.jpg",
+      "firstSeen": "2026-12-03T14:31:26.916Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=X802rXDPoEM",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "What is the Closing Auction Session (CAS)? New rules from Dec 7, 2026",
+      "link": "https://www.youtube.com/watch?v=X802rXDPoEM",
+      "published": "2026-12-03T11:00:29.000Z",
+      "summary": "In this video, you will learn about the revised SEBI rules for the Closing Auction Session, market closing timings, and F&O expiry settlements effective December 7, 2026. Knowing these updated schedules helps traders and investors plan end of day execution accurately and avoid confusion around closing prices and contract settlements. Regular equity trading will now run until 3:30 PM followed by a 10 minute closing auction until 3:40 PM, F&O trading will extend to 3:45 PM except for expiring index contracts closing at 3:30 PM, and expiring F&O contracts will settle using the 3:00 PM to 3:30 PM volume weighted average price.\n\nOpen a free demat account → https://zerodha.com/open-account/?c=AUO…",
+      "thumbnail": "https://i1.ytimg.com/vi/X802rXDPoEM/hqdefault.jpg",
+      "firstSeen": "2026-12-03T14:33:14.192Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=lKDZ8kR6q6Y",
       "platform": "youtube",
       "group": "Markets",
@@ -24639,11 +24687,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-20T19:45:37.299Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-11-20T22:25:40.004Z",
       "added": 0,
       "errors": 3
@@ -24937,6 +24980,11 @@
       "at": "2026-12-03T10:41:03.259Z",
       "added": 4,
       "errors": 0
+    },
+    {
+      "at": "2026-12-03T14:39:06.597Z",
+      "added": 4,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25061,5 +25109,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-03T10:41:03.259Z"
+  "lastRun": "2026-12-03T14:39:06.597Z"
 }
