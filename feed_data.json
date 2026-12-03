@@ -7,10 +7,34 @@
       "sourceName": "Zerodha Online (YouTube)",
       "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 04 December 2026, Friday",
       "link": "https://www.youtube.com/watch?v=6MK9NnM34eI",
-      "published": "2026-12-03T13:53:27.000Z",
+      "published": "2026-12-03T16:30:08.000Z",
       "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
       "thumbnail": "https://i3.ytimg.com/vi/6MK9NnM34eI/hqdefault.jpg",
       "firstSeen": "2026-12-03T14:33:14.192Z"
+    },
+    {
+      "id": "https://aftermarketreport.zerodha.com/p/markets-turn-cautious-ahead-of-rbi",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Aftermarket Report",
+      "title": "Markets turn cautious ahead of RBI policy; Nifty ends flat near 25,650",
+      "link": "https://aftermarketreport.zerodha.com/p/markets-turn-cautious-ahead-of-rbi",
+      "published": "2026-12-03T14:49:43.000Z",
+      "summary": "Welcome to Aftermarket Report, a newsletter where we do a quick daily wrap-up of what happened in the markets, both in India and globally. Markets Today Nifty opened with a 110-point gap-up at 25,780, tracking stable global cues, with oil prices also stabilising after their recent run-up. However, selling pressure emerged almost immediately, dragging the index towards 25,600 within the first hour. After briefly slipping below 25,575, the index staged a recovery towards 25,655 around 11:20 AM, but failed to sustain the momentum. Selling pressure intensified thereafter, pushing the index to an intraday low near 25,480 around 12:50 PM. The second half saw some buying interest emerge, helping t…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!DSDa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F441fcbf5-8149-4faf-a249-d1d62dbc2b38_1456x971.webp",
+      "firstSeen": "2026-12-03T17:25:15.128Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/okg8YT6Ckac",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "Gary Antonacci on How to Backtest Assets with Limited History",
+      "link": "https://www.youtube.com/shorts/okg8YT6Ckac",
+      "published": "2026-12-03T14:48:31.000Z",
+      "summary": "",
+      "thumbnail": "https://i4.ytimg.com/vi/okg8YT6Ckac/hqdefault.jpg",
+      "firstSeen": "2026-12-03T17:25:14.312Z"
     },
     {
       "id": "https://www.youtube.com/shorts/PpFCzKmLeAA",
@@ -24687,11 +24711,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-20T22:25:40.004Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-11-21T09:07:38.266Z",
       "added": 5,
       "errors": 3
@@ -24985,6 +25004,11 @@
       "at": "2026-12-03T14:39:06.597Z",
       "added": 4,
       "errors": 3
+    },
+    {
+      "at": "2026-12-03T17:33:07.518Z",
+      "added": 2,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25109,5 +25133,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-03T14:39:06.597Z"
+  "lastRun": "2026-12-03T17:33:07.518Z"
 }
