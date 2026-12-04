@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/shorts/2dFA5qAil70",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Why did Ola finally let dealers back in? ft. Mridula",
+      "link": "https://www.youtube.com/shorts/2dFA5qAil70",
+      "published": "2026-12-04T05:51:51.000Z",
+      "summary": "From EV king to No. 6! 📉 What happened to Ola Electric?\n\nOnce India’s leading electric scooter brand, Ola is now losing ground. How did it go from dominating the EV market to falling behind its competitors?\n\nIs this a temporary setback or the beginning of a bigger downfall?\n\n[Ola Electric, Bhavish Aggarwal, EV market, electric scooters, market share, business downfall, Indian startups, EV industry, business case study]",
+      "thumbnail": "https://i3.ytimg.com/vi/2dFA5qAil70/hqdefault.jpg",
+      "firstSeen": "2026-12-04T06:09:02.616Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=5Me1xeU598E",
       "platform": "youtube",
       "group": "Markets",
@@ -24747,11 +24759,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-21T13:44:07.073Z",
-      "added": 3,
-      "errors": 3
-    },
-    {
       "at": "2026-11-21T16:27:35.800Z",
       "added": 0,
       "errors": 3
@@ -25045,6 +25052,11 @@
       "at": "2026-12-04T02:51:22.415Z",
       "added": 3,
       "errors": 0
+    },
+    {
+      "at": "2026-12-04T06:17:00.138Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25169,5 +25181,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-04T02:51:22.415Z"
+  "lastRun": "2026-12-04T06:17:00.138Z"
 }
