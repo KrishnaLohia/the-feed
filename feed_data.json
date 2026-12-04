@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=5Me1xeU598E",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "India's Gold loan boom faces its biggest test | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=5Me1xeU598E",
+      "published": "2026-12-04T02:30:07.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nHow Falling Gold Prices Are Affecting India's Gold Loan Companies\nGold prices have fallen sharply from their January 2026 peak, creating fresh challenges for India's gold loan industry. As the value of pledged jewellery declines, lenders face rising loan-to-value (LTV) ratios, increasing the risk of defaults and jewellery auctions.\nThe story explores how the rapid growth of gold loans in India's retail credit market has made lenders more exposed to gold price movements. It explains how borrowers used…",
+      "thumbnail": "https://i2.ytimg.com/vi/5Me1xeU598E/hqdefault.jpg",
+      "firstSeen": "2026-12-04T02:43:46.840Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/how-far-has-ai-really-come-in-medicine",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "How far has AI really come in medicine?",
+      "link": "https://thedailybrief.zerodha.com/p/how-far-has-ai-really-come-in-medicine",
+      "published": "2026-12-04T02:19:23.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. How far has AI really come in medicine? While tech giants like Anthropic and OpenAI are spending hundreds of millions on biotech startups and AI models like AlphaFold have revolutionise…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!r9-W!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63c6eb08-6296-43cf-8da1-5051aed31774_1536x1024.png",
+      "firstSeen": "2026-12-04T02:43:47.030Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=gDbKfykN9M0",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "How far has AI come in medicine? | India needs better, not more food | The Daily Brief #603",
+      "link": "https://www.youtube.com/watch?v=gDbKfykN9M0",
+      "published": "2026-12-04T01:36:55.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n\n1. How far has AI come in medicine?\nAI is making progress in medicine, from predicting protein structures and designing potential drugs to helping doctors diagnose and treat patients. However, developing a successful medicine involves much more than identifying promising molecules. Clinical trials, unpredictable biological responses and real-world patient outcom…",
+      "thumbnail": "https://i4.ytimg.com/vi/gDbKfykN9M0/hqdefault.jpg",
+      "firstSeen": "2026-12-04T02:43:46.599Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=6MK9NnM34eI",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -24711,11 +24747,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-21T09:07:38.266Z",
-      "added": 5,
-      "errors": 3
-    },
-    {
       "at": "2026-11-21T13:44:07.073Z",
       "added": 3,
       "errors": 3
@@ -25009,6 +25040,11 @@
       "at": "2026-12-03T17:33:07.518Z",
       "added": 2,
       "errors": 3
+    },
+    {
+      "at": "2026-12-04T02:51:22.415Z",
+      "added": 3,
+      "errors": 0
     }
   ],
   "directSources": [
@@ -25133,5 +25169,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-03T17:33:07.518Z"
+  "lastRun": "2026-12-04T02:51:22.415Z"
 }
