@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/shorts/qqWnrhXuSiI",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "Gary Antonacci on How to Deal with Unexpected Drawdowns",
+      "link": "https://www.youtube.com/shorts/qqWnrhXuSiI",
+      "published": "2026-12-05T14:42:08.000Z",
+      "summary": "",
+      "thumbnail": "https://i2.ytimg.com/vi/qqWnrhXuSiI/hqdefault.jpg",
+      "firstSeen": "2026-12-05T17:25:42.656Z"
+    },
+    {
       "id": "https://aftermarketreport.zerodha.com/p/rbi-hikes-repo-rate-to-6-nifty-navigates",
       "platform": "substack",
       "group": "Markets",
@@ -24927,11 +24939,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-22T16:41:17.609Z",
-      "added": 2,
-      "errors": 3
-    },
-    {
       "at": "2026-11-22T19:11:06.147Z",
       "added": 1,
       "errors": 0
@@ -25225,6 +25232,11 @@
       "at": "2026-12-05T14:41:27.429Z",
       "added": 1,
       "errors": 3
+    },
+    {
+      "at": "2026-12-05T17:33:21.145Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25349,5 +25361,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-05T14:41:27.429Z"
+  "lastRun": "2026-12-05T17:33:21.145Z"
 }
