@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=Yh5FpWzRjvA",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "Weekly Market Metrics | Week 49 (30 Nov–4 Dec 2026) | NIFTY Struggles at 26,000. What's Next?",
+      "link": "https://www.youtube.com/watch?v=Yh5FpWzRjvA",
+      "published": "2026-12-05T05:51:12.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPIXG\n\nWelcome to Weekly Market Metrics — your weekend wrap-up of everything that mattered in the markets this week, plus a quick peek into what’s coming up next!\n\nI’m your host, Sandeep Rao (SEBI Registered Research Analyst – INH000013059).\n\nWe’re in Week 49 of 2026, and as we enter the final month of the year, markets are taking a breather after November’s strong rally. NIFTY ended the week marginally higher, gaining 0.36% to close around 25,700, after briefly crossing the 26,000 mark. While the broader…",
+      "thumbnail": "https://i2.ytimg.com/vi/Yh5FpWzRjvA/hqdefault.jpg",
+      "firstSeen": "2026-12-05T09:59:19.828Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/weekly-tidbits-16",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "Weekly Tidbits #16",
+      "link": "https://thedailybrief.zerodha.com/p/weekly-tidbits-16",
+      "published": "2026-12-05T05:01:04.000Z",
+      "summary": "Hi everyone, I’m Mridula , and welcome to the sixteenth edition of Weekly Tidbits. We read a lot of news that never makes it into a full Daily Brief story. So, each week, we pick some of the best ones and add a little context. We sort them into GEIC: Global, Economy, Industry and Company. Let’s get started! If you prefer watching the video, here is the link: G — Global [1] OPEC+ delays its decision on oil output OPEC+ has delayed its decision on how much oil each member can pump in 2027. The group met on November 29 but couldn’t agree on new limits, and now plans to decide by June. The group caps its members’ output to prevent too much oil from flooding the market and dragging prices down.…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!Ktsv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff608f604-d7b7-4ad9-8ca3-fd82f19decf3_1536x1024.png",
+      "firstSeen": "2026-12-05T09:59:20.503Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=zriaHfli21E",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Weekly Tidbits: 5th Dec | OPEC+, GST Growth, WhatsApp Rules & AI Deals",
+      "link": "https://www.youtube.com/watch?v=zriaHfli21E",
+      "published": "2026-12-05T04:49:44.000Z",
+      "summary": "Welcome to Weekly Tidbits by Markets by Zerodha, where we explore interesting stories from around the world that don't always make it into a full Daily Brief episode.\n\nThis week, we bring you 12 stories across Global, Economy, Industry and Company (GEIC), covering OPEC+'s oil production plans, AI and data security, India's GST collections, power distribution companies, palm oil imports, deep-sea oil exploration, WhatsApp's SIM rules and major developments in the energy and AI sectors.\n\n00:00 Intro\nG — Global\n00:22 OPEC+ delays its decision on oil output\n01:17 Big Tech warns that AI could put encryption at risk\n02:25 The world's climate talks end without a deal\nE — Economy\n03:19 India's GST…",
+      "thumbnail": "https://i3.ytimg.com/vi/zriaHfli21E/hqdefault.jpg",
+      "firstSeen": "2026-12-05T09:59:19.419Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=_LKImUF17os",
+      "platform": "youtube",
+      "group": "Zero1",
+      "sourceName": "Zero1 by Zerodha (YouTube)",
+      "title": "How to Invest for the Next 10 Years?",
+      "link": "https://www.youtube.com/watch?v=_LKImUF17os",
+      "published": "2026-12-05T04:30:10.000Z",
+      "summary": "Open a free demat account → https://zerodha.com/open-account/?c=AUTASB    \n                                        \nThis is episode 3/5 of our new Zero to 1 investing series. \nToday we plan your Portfolio Strategy and the right way to choose Investments! \nEven if you are not a beginner, this episode will help you reflect on your investing journey.\n\nAs always you can find the all the calculators & additional resources used in the video here-\nhttps://docs.google.com/spreadsheets/d/14U3wnhboSY9JnQFuPknsU9xBx5PuXXr6Xy90yIrV9Y4/edit?gid=1013635019#gid=1013635019\nMake sure you make a copy of this sheet incase you want to edit.\n\nThe team is reading all your comments, so please let us know if this…",
+      "thumbnail": "https://i4.ytimg.com/vi/_LKImUF17os/hqdefault.jpg",
+      "firstSeen": "2026-12-05T10:03:38.585Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=AnaJL_KXH1I",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Why India Still Imports Tunnel Boring Machines | Markets by Zerodha Hindi",
+      "link": "https://www.youtube.com/watch?v=AnaJL_KXH1I",
+      "published": "2026-12-05T04:30:03.000Z",
+      "summary": "India’s infrastructure expansion is driving demand for tunnel boring machines (TBMs), but the country still depends heavily on imports, especially from China. \n\nThis video explains how TBMs work, how China built its global dominance, and what India is doing to develop its own manufacturing capabilities. It also explores the opportunities for companies like BEML, L&T and global players expanding their presence in India.\n\nChapters: \n00:00 India’s Infrastructure Boom & Dependence on Imported TBMs\n01:31 Introduction: What This Video Covers\n02:04 Tunnel Boring Machines vs Drill-and-Blast\n03:06 How TBMs Work: Components, Customisation & Costs\n04:49 How China Built Its TBM Industry\n05:49 China’s S…",
+      "thumbnail": "https://i2.ytimg.com/vi/AnaJL_KXH1I/hqdefault.jpg",
+      "firstSeen": "2026-12-05T09:59:20.007Z"
+    },
+    {
       "id": "https://www.youtube.com/shorts/EYd3454qEas",
       "platform": "youtube",
       "group": "Markets",
@@ -24855,11 +24915,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-22T09:15:49.810Z",
-      "added": 7,
-      "errors": 0
-    },
-    {
       "at": "2026-11-22T13:36:06.153Z",
       "added": 2,
       "errors": 3
@@ -25153,6 +25208,11 @@
       "at": "2026-12-04T22:48:23.006Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-05T10:07:16.344Z",
+      "added": 5,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25277,5 +25337,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-04T22:48:23.006Z"
+  "lastRun": "2026-12-05T10:07:16.344Z"
 }
