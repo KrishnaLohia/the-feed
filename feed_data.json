@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://aftermarketreport.zerodha.com/p/rbi-hikes-repo-rate-to-6-nifty-navigates",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Aftermarket Report",
+      "title": "RBI hikes repo rate to 6%; Nifty navigates a choppy week to close near 25,700",
+      "link": "https://aftermarketreport.zerodha.com/p/rbi-hikes-repo-rate-to-6-nifty-navigates",
+      "published": "2026-12-05T14:06:19.000Z",
+      "summary": "Welcome to the weekly edition of Aftermarket Report, where we wrap up the week in the markets and take you through everything that mattered, both in India and globally. Weekly market performance The Nifty swung widely this week but ended close to where it started. It jumped 2.12% on Monday to 26,150.55, the day the MSCI index changes took effect, then slipped for three straight sessions to 25,648.50 on Thursday. On Friday, the RBI’s 50 basis-point rate hike briefly pulled the index lower, but it recovered to close at 25,698.90, up 0.36% for the week. The gap between the week’s highest and lowest close was 502 points, or 1.96%. The Sensex gained 0.55% to 83,797. Smaller companies did a littl…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!6EWK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F475b8ee3-57e0-4ad5-8a39-2d31277a30c0_1456x971.webp",
+      "firstSeen": "2026-12-05T14:33:50.767Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=Yh5FpWzRjvA",
       "platform": "youtube",
       "group": "Markets",
@@ -24915,11 +24927,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-22T13:36:06.153Z",
-      "added": 2,
-      "errors": 3
-    },
-    {
       "at": "2026-11-22T16:41:17.609Z",
       "added": 2,
       "errors": 3
@@ -25213,6 +25220,11 @@
       "at": "2026-12-05T10:07:16.344Z",
       "added": 5,
       "errors": 3
+    },
+    {
+      "at": "2026-12-05T14:41:27.429Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25337,5 +25349,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-05T10:07:16.344Z"
+  "lastRun": "2026-12-05T14:41:27.429Z"
 }
