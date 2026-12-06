@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=RTNMkoXNm5o",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "Bollinger Bands: Not a Mean Reversion Indicator? | The Story of the Indicator Ep. 4",
+      "link": "https://www.youtube.com/watch?v=RTNMkoXNm5o",
+      "published": "2026-12-06T04:18:46.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPIXG\n\nI’m your host, Sandeep Rao (SEBI Registered Research Analyst - INH000013059).\n\nIn this episode, we explore the story of Bollinger Bands, one of the most widely used indicators in technical analysis. We look at how John Bollinger developed the indicator, the ideas that came before it, and how an options trader with a background in filmmaking ended up creating one of the most familiar tools on stock charts.\n\nWe break down how Bollinger Bands work, how standard deviation determines their width, and wh…",
+      "thumbnail": "https://i3.ytimg.com/vi/RTNMkoXNm5o/hqdefault.jpg",
+      "firstSeen": "2026-12-06T09:42:36.303Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=mpZwwJr1aPs",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Weekly Tidbits Hindi: 6th Dec | SpiceJet, JSW Motors, RBI & AI",
+      "link": "https://www.youtube.com/watch?v=mpZwwJr1aPs",
+      "published": "2026-12-06T03:30:21.000Z",
+      "summary": "Welcome to Weekly Tidbits by Markets by Zerodha! This week, we cover 11 important developments across Company, Industry, Economy and Global (CIEG) segments.\n\nFrom SpiceJet's deepening financial crisis and JSW Motors' entry into the passenger vehicle market to RBI's latest repo rate hike and the growing role of AI in debt collection and cybersecurity, here's what happened across businesses, industries and global markets this week.\n\n00:00 Intro\nC – Company\n00:29 SpiceJet's cash crisis deepens, forcing flight cancellations and a reduction in its approved winter flight schedule.\n01:25 JSW Motors enters India's passenger vehicle market with its first SUV and plans to expand its model lineup.\n02:…",
+      "thumbnail": "https://i2.ytimg.com/vi/mpZwwJr1aPs/hqdefault.jpg",
+      "firstSeen": "2026-12-06T09:42:36.422Z"
+    },
+    {
       "id": "https://www.youtube.com/shorts/qqWnrhXuSiI",
       "platform": "youtube",
       "group": "Markets",
@@ -68,7 +92,7 @@
       "title": "How to Invest for the Next 10 Years?",
       "link": "https://www.youtube.com/watch?v=_LKImUF17os",
       "published": "2026-12-05T04:30:10.000Z",
-      "summary": "Open a free demat account → https://zerodha.com/open-account/?c=AUTASB    \n                                        \nThis is episode 3/5 of our new Zero to 1 investing series. \nToday we plan your Portfolio Strategy and the right way to choose Investments! \nEven if you are not a beginner, this episode will help you reflect on your investing journey.\n\nAs always you can find the all the calculators & additional resources used in the video here-\nhttps://docs.google.com/spreadsheets/d/14U3wnhboSY9JnQFuPknsU9xBx5PuXXr6Xy90yIrV9Y4/edit?gid=1013635019#gid=1013635019\nMake sure you make a copy of this sheet incase you want to edit.\n\nThe team is reading all your comments, so please let us know if this…",
+      "summary": "Open a free demat account → https://zerodha.com/open-account/?c=AUTASB    \n                                        \nThis is episode 3/5 of our new Zero to 1 investing series. \nToday we plan your Portfolio Strategy and the right way to choose Investments! \nEven if you are not a beginner, this episode will help you reflect on your investing journey.\n\n\nIf you have are yet to decide your goal based allocation and set up your SIP checkout our episode 2 and use the calculator below\nhttps://docs.google.com/spreadsheets/d/14U3wnhboSY9JnQFuPknsU9xBx5PuXXr6Xy90yIrV9Y4/edit?gid=1013635019#gid=1013635019\nMake sure you make a copy of this sheet incase you want to edit.\n\nThe team is reading all your comm…",
       "thumbnail": "https://i4.ytimg.com/vi/_LKImUF17os/hqdefault.jpg",
       "firstSeen": "2026-12-05T10:03:38.585Z"
     },
@@ -137,7 +161,7 @@
       "platform": "youtube",
       "group": "Zero1",
       "sourceName": "Zero1 by Zerodha (YouTube)",
-      "title": "Escape the 9-5 trap",
+      "title": "Ep 1 - Why should we invest?",
       "link": "https://www.youtube.com/watch?v=lGmnYJuOVRM",
       "published": "2026-12-04T13:15:19.000Z",
       "summary": "Open a free demat account → https://zerodha.com/open-account/?c=AUTASB\n\nWelcome to the Zero to 1 series on investing & retiring early.\nWe’ll start from the basics, set up your first SIP, build your first portfolio, and finally make a retire early (FIRE) plan that fits your life.\nIf you don’t know where to start, this series is for you.\n\nAll the resources shared in this series are free to use.\nInvesting Series Toolkit: open the sheet, click File → Make a copy, and fill it in along with us.\nhttps://docs.google.com/spreadsheets/d/1jGJ6DdifG0EnUTTR0NzKeGuFyKz2KLcAgerf3uppsbo/edit?usp=sharing\nUse your own numbers, which will help you in making your own customized plan.\n\nThis is a 5 episode serie…",
@@ -401,7 +425,7 @@
       "platform": "youtube",
       "group": "Markets",
       "sourceName": "In The Money (YouTube)",
-      "title": "Gary Antonacci on What is the Global Equities Momentum(GEM) Strategy",
+      "title": "Gary Antonacci's Global Equities Momentum (GEM) Strategy",
       "link": "https://www.youtube.com/shorts/F8a1eEU2EDE",
       "published": "2026-12-02T13:14:11.000Z",
       "summary": "",
@@ -1601,7 +1625,7 @@
       "platform": "youtube",
       "group": "Zero1",
       "sourceName": "Zero1 by Zerodha (YouTube)",
-      "title": "Why ₹1000 is good enough for your first SIP",
+      "title": "Ep 2 - Setting up your first SIP",
       "link": "https://www.youtube.com/watch?v=t0zI3bmIPsE",
       "published": "2026-11-21T04:30:35.000Z",
       "summary": "Open a free demat account → https://zerodha.com/open-account/?c=AUTASB    \n                                        \nThis is episode 2/5 of our new Zero to 1 investing series. Today we plan your SIP strategy & setup your first SIP.\nEven if you are not a beginner, this episode will help you reflect on your investing journey.\n\nAs always you can find the all the calculators & additional resources used in the video here-\nhttps://docs.google.com/spreadsheets/d/14U3wnhboSY9JnQFuPknsU9xBx5PuXXr6Xy90yIrV9Y4/edit?gid=1013635019#gid=1013635019\nMake sure you make a copy of this sheet incase you want to edit.\n\nThe team is reading all your comments, so please let us know if this series is helpful!\nSee yo…",
@@ -24939,11 +24963,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-23T10:09:20.805Z",
-      "added": 3,
-      "errors": 3
-    },
-    {
       "at": "2026-11-23T16:22:13.790Z",
       "added": 6,
       "errors": 3
@@ -25237,6 +25256,11 @@
       "at": "2026-12-05T22:34:02.784Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-06T09:50:14.248Z",
+      "added": 2,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25361,5 +25385,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-05T22:34:02.784Z"
+  "lastRun": "2026-12-06T09:50:14.248Z"
 }
