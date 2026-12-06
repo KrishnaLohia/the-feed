@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=0P2ALy9vooU",
+      "platform": "youtube",
+      "group": "Rainmatter Foundation",
+      "sourceName": "The Climate Brief (YouTube)",
+      "title": "Why Indian Cities Need More Car-Free Streets",
+      "link": "https://www.youtube.com/watch?v=0P2ALy9vooU",
+      "published": "2026-12-06T13:44:29.000Z",
+      "summary": "Have you ever wondered what would happen if cars were not allowed to enter certain streets or specific periods of time? From Ahmedabad to Chennai , many Indian cities have a car free success story you’ve probably never heard of! In this episode of the Climate Brief, we’re breaking down what car free streets are and how it solves multiple problems at once!\n\n0:00 - Introduction\n0:49 - Chapter 1: Where Are India’s Car-Free Streets\n4:16 - Chapter 2: Why Car-Free Streets Matter \n\n#carfree #indiancities #bengaluru #chennai #ahmedabad #carfreestreet #pedestrianfriendly #bestinindia #indianews #climateaction #climatecrisis #climatebrief #cars #airpollution",
+      "thumbnail": "https://i1.ytimg.com/vi/0P2ALy9vooU/hqdefault.jpg",
+      "firstSeen": "2026-12-06T14:38:03.225Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=RTNMkoXNm5o",
       "platform": "youtube",
       "group": "Markets",
@@ -24963,11 +24975,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-23T16:22:13.790Z",
-      "added": 6,
-      "errors": 3
-    },
-    {
       "at": "2026-11-23T20:36:06.343Z",
       "added": 2,
       "errors": 3
@@ -25261,6 +25268,11 @@
       "at": "2026-12-06T09:50:14.248Z",
       "added": 2,
       "errors": 3
+    },
+    {
+      "at": "2026-12-06T14:41:40.237Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25385,5 +25397,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-06T09:50:14.248Z"
+  "lastRun": "2026-12-06T14:41:40.237Z"
 }
