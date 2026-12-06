@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=XLxP_VwtvfA",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 07 December 2026, Monday",
+      "link": "https://www.youtube.com/watch?v=XLxP_VwtvfA",
+      "published": "2026-12-06T16:35:56.000Z",
+      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
+      "thumbnail": "https://i1.ytimg.com/vi/XLxP_VwtvfA/hqdefault.jpg",
+      "firstSeen": "2026-12-06T17:26:02.791Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=0P2ALy9vooU",
       "platform": "youtube",
       "group": "Rainmatter Foundation",
@@ -24975,11 +24987,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-23T20:36:06.343Z",
-      "added": 2,
-      "errors": 3
-    },
-    {
       "at": "2026-11-23T23:32:27.869Z",
       "added": 0,
       "errors": 3
@@ -25273,6 +25280,11 @@
       "at": "2026-12-06T14:41:40.237Z",
       "added": 1,
       "errors": 3
+    },
+    {
+      "at": "2026-12-06T17:31:53.137Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25397,5 +25409,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-06T14:41:40.237Z"
+  "lastRun": "2026-12-06T17:31:53.137Z"
 }
