@@ -73,6 +73,18 @@
       "firstSeen": "2026-12-07T17:20:23.472Z"
     },
     {
+      "id": "https://inthemoneybyzerodha.substack.com/p/how-to-spot-a-bad-backtest-before",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "In the Money (Substack)",
+      "title": "How to spot a bad Backtest (Before you risk real money)",
+      "link": "https://inthemoneybyzerodha.substack.com/p/how-to-spot-a-bad-backtest-before",
+      "published": "2026-12-07T12:01:23.000Z",
+      "summary": "Welcome to the Midweek edition of The Long and the Short — a show where you can expect an honest take on trading, something you won’t hear elsewhere. If you look for backtests or strategies on YouTube, I’m sure you’ve seen thumbnails like these. “This strategy made 8,600 points.” “1% move, 6000% return.” “EMA strategy with 5,000+ points.” A big number, a green arrow, and a chart going from the bottom left to the top right. I would like to call it a honey-trap backtest, and I will tell you why. Most people click on these videos for one of two reasons: either because of the face on the thumbnail, or because of the eye-catching number and the flashy claims. And honestly, I do know why they exi…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!RxxV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdc086e3-a6cc-409f-81be-516c2d1e4609_1296x516.png",
+      "firstSeen": "2026-12-08T01:19:09.994Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=UgJrCGto0Vw",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -25131,11 +25143,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-24T22:03:59.234Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-11-25T00:09:11.422Z",
       "added": 0,
       "errors": 3
@@ -25429,6 +25436,11 @@
       "at": "2026-12-07T22:12:05.034Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-08T01:28:27.358Z",
+      "added": 1,
+      "errors": 0
     }
   ],
   "directSources": [
@@ -25553,5 +25565,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-07T22:12:05.034Z"
+  "lastRun": "2026-12-08T01:28:27.358Z"
 }
