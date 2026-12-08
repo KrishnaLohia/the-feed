@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/shorts/um0f3oKswtE",
+      "platform": "youtube",
+      "group": "Rainmatter Foundation",
+      "sourceName": "The Climate Brief (YouTube)",
+      "title": "Fossil Fuel Still Not OUT?!",
+      "link": "https://www.youtube.com/shorts/um0f3oKswtE",
+      "published": "2026-12-08T17:06:38.000Z",
+      "summary": "Watch the full video on our channel!\n\n#cop #cop31 #turkey #climatenews #climatechange #climatecrisis #climateconvention #un #unitednations #indianews #bestinindia #fossilfuels #climategoals #globalwarming",
+      "thumbnail": "https://i2.ytimg.com/vi/um0f3oKswtE/hqdefault.jpg",
+      "firstSeen": "2026-12-08T20:49:53.396Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=-upbJnbAWfM",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -25287,11 +25299,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-25T18:55:39.315Z",
-      "added": 0,
-      "errors": 0
-    },
-    {
       "at": "2026-11-25T21:13:22.619Z",
       "added": 0,
       "errors": 3
@@ -25585,6 +25592,11 @@
       "at": "2026-12-08T17:04:38.341Z",
       "added": 7,
       "errors": 0
+    },
+    {
+      "at": "2026-12-08T20:53:23.070Z",
+      "added": 1,
+      "errors": 0
     }
   ],
   "directSources": [
@@ -25709,5 +25721,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-08T17:04:38.341Z"
+  "lastRun": "2026-12-08T20:53:23.070Z"
 }
