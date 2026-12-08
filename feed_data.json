@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/shorts/VRFYL1_eI0w",
+      "platform": "youtube",
+      "group": "Zero1",
+      "sourceName": "Zero1 by Zerodha (YouTube)",
+      "title": "Should you buy GOLD?🤔",
+      "link": "https://www.youtube.com/shorts/VRFYL1_eI0w",
+      "published": "2026-12-08T12:30:03.000Z",
+      "summary": "This is the RIGHT time to Invest in Gold?\n\nGold has fallen about 30% from it’s all time high after a remarkable rally for the last few years.\nJewellery has been the favourite way for Indians to Invest but 1 lakh spent on jewellery almost never gets you 1 lakh worth of Gold.\nMore than 15% of this value goes towards other charges.\n\nWhile buying a gold Jewellery carries priceless emotions, from an Investment perspective other options like Coin/Bar, ETF or Mutual Fundare worth evaluating.\n\nCheckout our calculator to know what makes sense for you.",
+      "thumbnail": "https://i3.ytimg.com/vi/VRFYL1_eI0w/hqdefault.jpg",
+      "firstSeen": "2026-12-08T12:43:12.571Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/F4lIr9SbeVk",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "All you need to know about: Milestone Gears IPO",
+      "link": "https://www.youtube.com/shorts/F4lIr9SbeVk",
+      "published": "2026-12-08T07:02:18.000Z",
+      "summary": "Milestone Gears’ ₹975 crore IPO opens from December 8 to December 10, 2026, at a price band of ₹211 to ₹222 per share. In this video, we break down how Milestone Gears' precision transmission components business works, its leadership in India's tractor gears market, growing EV exposure, financial performance, and key business risks.\n\nFounded in 1984, Milestone Gears manufactures precision transmission components such as bull gears, internal ring gears, and rear axles. The company supplies all nine leading tractor manufacturers in India, including Mahindra, TAFE, Escorts Kubota, and Sonalika. It holds an estimated 37% volume share in tractor bull gears and 43% in internal ring gears. While t…",
+      "thumbnail": "https://i3.ytimg.com/vi/F4lIr9SbeVk/hqdefault.jpg",
+      "firstSeen": "2026-12-08T12:40:46.451Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=01WANOsRBzo",
       "platform": "youtube",
       "group": "Markets",
@@ -185,7 +209,7 @@
       "platform": "youtube",
       "group": "Rainmatter Foundation",
       "sourceName": "The Climate Brief (YouTube)",
-      "title": "Why Indian Cities Need More Car-Free Streets",
+      "title": "What Happens When Indian Cities Go Car-Free?",
       "link": "https://www.youtube.com/watch?v=0P2ALy9vooU",
       "published": "2026-12-06T13:44:29.000Z",
       "summary": "Have you ever wondered what would happen if cars were not allowed to enter certain streets or specific periods of time? From Ahmedabad to Chennai , many Indian cities have a car free success story you’ve probably never heard of! In this episode of the Climate Brief, we’re breaking down what car free streets are and how it solves multiple problems at once!\n\n0:00 - Introduction\n0:49 - Chapter 1: Where Are India’s Car-Free Streets\n4:16 - Chapter 2: Why Car-Free Streets Matter \n\n#carfree #indiancities #bengaluru #chennai #ahmedabad #carfreestreet #pedestrianfriendly #bestinindia #indianews #climateaction #climatecrisis #climatebrief #cars #airpollution",
@@ -25179,11 +25203,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-25T10:51:18.118Z",
-      "added": 3,
-      "errors": 3
-    },
-    {
       "at": "2026-11-25T15:58:10.909Z",
       "added": 8,
       "errors": 0
@@ -25477,6 +25496,11 @@
       "at": "2026-12-08T04:40:41.197Z",
       "added": 3,
       "errors": 3
+    },
+    {
+      "at": "2026-12-08T12:46:51.388Z",
+      "added": 2,
+      "errors": 0
     }
   ],
   "directSources": [
@@ -25601,5 +25625,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-08T04:40:41.197Z"
+  "lastRun": "2026-12-08T12:46:51.388Z"
 }
