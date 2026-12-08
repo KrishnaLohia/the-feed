@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=01WANOsRBzo",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Why does India want 10,000 GI tags by 2030? | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=01WANOsRBzo",
+      "published": "2026-12-08T03:16:44.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nWhy Does India Want 10,000 GI Tags?\nIndia wants to increase its Geographical Indication (GI) tags to 10,000 by 2030. But what exactly do these tags do, and can they actually help farmers, artisans and businesses earn more?\nThis story explores how GI tags protect products linked to specific regions, using examples like Ratnagiri Alphonso mangoes, Darjeeling tea, Banarasi sarees and Bikaneri Bhujia. It explains how producers can apply for GI protection, how these tags help prevent misuse of regional na…",
+      "thumbnail": "https://i1.ytimg.com/vi/01WANOsRBzo/hqdefault.jpg",
+      "firstSeen": "2026-12-08T04:32:55.765Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/the-economics-of-a-badly-fitting",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "The economics of a badly fitting shirt",
+      "link": "https://thedailybrief.zerodha.com/p/the-economics-of-a-badly-fitting",
+      "published": "2026-12-08T01:54:35.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. The economics of a badly fitting shirt India just updated its clothing size standards to match body measurements instead of relying on US and UK labels that rarely fit Indian proportion…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!RgeJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dce248a-0413-4cb1-9e0c-7b8dbacebb2f_1536x1024.png",
+      "firstSeen": "2026-12-08T04:32:56.108Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=MY6UoZN5VVo",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "What does a badly fitted shirt cost? | Where does India's cess money go? | The Daily Brief #605",
+      "link": "https://www.youtube.com/watch?v=MY6UoZN5VVo",
+      "published": "2026-12-08T01:30:21.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n1. The economics of a badly fitting shirt\nIndia is moving towards standardised clothing sizes based on the body measurements of Indian consumers. The new BIS standard, along with the INDIAsize project, could help clothing brands improve fit and reduce costs associated with excess inventory, online returns and textile waste.\n\nWe’ll cover:\n- Why Western clothing si…",
+      "thumbnail": "https://i2.ytimg.com/vi/MY6UoZN5VVo/hqdefault.jpg",
+      "firstSeen": "2026-12-08T04:32:55.487Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=2zzH0FOdQY8",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -25143,11 +25179,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-25T00:09:11.422Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-11-25T10:51:18.118Z",
       "added": 3,
       "errors": 3
@@ -25441,6 +25472,11 @@
       "at": "2026-12-08T01:28:27.358Z",
       "added": 1,
       "errors": 0
+    },
+    {
+      "at": "2026-12-08T04:40:41.197Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25565,5 +25601,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-08T01:28:27.358Z"
+  "lastRun": "2026-12-08T04:40:41.197Z"
 }
