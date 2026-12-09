@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=vO8s2wV_dzU",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 10 December 2026, Thursday",
+      "link": "https://www.youtube.com/watch?v=vO8s2wV_dzU",
+      "published": "2026-12-09T16:00:47.000Z",
+      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
+      "thumbnail": "https://i3.ytimg.com/vi/vO8s2wV_dzU/hqdefault.jpg",
+      "firstSeen": "2026-12-09T14:00:27.282Z"
+    },
+    {
+      "id": "https://aftermarketreport.zerodha.com/p/caution-prevails-ahead-of-fed-decision",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Aftermarket Report",
+      "title": "Caution prevails ahead of Fed decision; Nifty closes near 25,950",
+      "link": "https://aftermarketreport.zerodha.com/p/caution-prevails-ahead-of-fed-decision",
+      "published": "2026-12-09T14:32:17.000Z",
+      "summary": "Welcome to Aftermarket Report, a newsletter where we do a quick daily wrap-up of what happened in the markets, both in India and globally. Markets Today Nifty opened flat at 25,938, tracking volatile global markets ahead of tonight’s US Fed policy decision, while stable oil prices offered some support. The index initially witnessed strong buying interest, climbing above 26,025 within the first 30 minutes. However, selling pressure emerged at higher levels, dragging the index towards 25,890 by 10:45 AM. A brief recovery followed, helping the index climb back towards 25,950 before the end of the first half. The second half saw renewed selling pressure, with Nifty slipping to an intraday low o…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!g31-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd41547f-fb1d-46a9-ab74-c30be7d03a27_1456x971.webp",
+      "firstSeen": "2026-12-09T19:10:51.490Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=bvyUbSj0Bmg",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "Why Do Interest Rates Matter for Stock Market Investors? | Part 1 | The Long & The Short Ep. 61",
+      "link": "https://www.youtube.com/watch?v=bvyUbSj0Bmg",
+      "published": "2026-12-09T14:30:27.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPIXG\n\nDo rate cuts really lift the stock market, and do rate hikes really pull it down? And if they do, is there something traders and investors can actually use?\n\nIn this episode of The Long & The Short, we explore where the idea that interest rates drive stock markets comes from, and how it has been studied over the last 60 years. We start with the basics: what an interest rate is, what the repo rate is and how it works, and how a change in the repo rate travels through to loans, EMIs and deposits.\n\nWe…",
+      "thumbnail": "https://i3.ytimg.com/vi/bvyUbSj0Bmg/hqdefault.jpg",
+      "firstSeen": "2026-12-09T19:10:50.816Z"
+    },
+    {
       "id": "https://www.youtube.com/shorts/iMNIfX64HDA",
       "platform": "youtube",
       "group": "Markets",
@@ -11,18 +47,6 @@
       "summary": "Around a third of India's online orders get returned, and many are thrown away unworn. 📉 See how India's updated sizing standards could finally fix this. 👇\n\n[retail, ecommerce, economy, India, business, fashion]",
       "thumbnail": "https://i2.ytimg.com/vi/iMNIfX64HDA/hqdefault.jpg",
       "firstSeen": "2026-12-09T13:58:40.551Z"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=vO8s2wV_dzU",
-      "platform": "youtube",
-      "group": "Zerodha Online",
-      "sourceName": "Zerodha Online (YouTube)",
-      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 10 December 2026, Thursday",
-      "link": "https://www.youtube.com/watch?v=vO8s2wV_dzU",
-      "published": "2026-12-09T13:38:00.000Z",
-      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
-      "thumbnail": "https://i3.ytimg.com/vi/vO8s2wV_dzU/hqdefault.jpg",
-      "firstSeen": "2026-12-09T14:00:27.282Z"
     },
     {
       "id": "https://www.youtube.com/shorts/vxJ_v3sWdFk",
@@ -25431,11 +25455,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-26T15:37:37.656Z",
-      "added": 4,
-      "errors": 3
-    },
-    {
       "at": "2026-11-26T18:42:58.499Z",
       "added": 0,
       "errors": 3
@@ -25729,6 +25748,11 @@
       "at": "2026-12-09T14:06:18.263Z",
       "added": 11,
       "errors": 3
+    },
+    {
+      "at": "2026-12-09T19:18:40.460Z",
+      "added": 2,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25853,5 +25877,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-09T14:06:18.263Z"
+  "lastRun": "2026-12-09T19:18:40.460Z"
 }
