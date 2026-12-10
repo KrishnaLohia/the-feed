@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=gou9lkzHaC0",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Why is Tata Sons being forced to go public? | The economics of panchayats | The Daily Brief #607",
+      "link": "https://www.youtube.com/watch?v=gou9lkzHaC0",
+      "published": "2026-12-10T02:20:49.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n1. Why is Tata Sons being forced to go public?\nTata Sons is facing pressure from the RBI to list on the stock market, but the decision goes beyond regulatory compliance. The company is caught between the RBI's rules for large NBFCs, the Tata Trusts' charitable interests, the Shapoorji Pallonji Group's desire to exit, and a growing leadership disagreement between…",
+      "thumbnail": "https://i4.ytimg.com/vi/gou9lkzHaC0/hqdefault.jpg",
+      "firstSeen": "2026-12-10T02:27:00.515Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=vO8s2wV_dzU",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -25455,11 +25467,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-26T21:05:19.007Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-11-27T00:04:59.521Z",
       "added": 0,
       "errors": 3
@@ -25753,6 +25760,11 @@
       "at": "2026-12-09T23:46:51.656Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-10T02:34:54.407Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25877,5 +25889,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-09T23:46:51.656Z"
+  "lastRun": "2026-12-10T02:34:54.407Z"
 }
