@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "https://thedailybrief.zerodha.com/p/tata-sons-many-destinies-collapse",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "Tata Sons’ many destinies collapse into one",
+      "link": "https://thedailybrief.zerodha.com/p/tata-sons-many-destinies-collapse",
+      "published": "2026-12-10T02:47:18.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. Tata Sons’ many destinies collapse into one After years of pushing back, Tata Sons is finally getting ready to list on the stock market, with a plan due to the RBI by December 11. Here…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!Fxsu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32e36186-992d-4387-9b8c-1e4aa7a2190f_1536x1024.png",
+      "firstSeen": "2026-12-10T05:52:39.670Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=lRBfak_nlHM",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Why is private coal mining in India so slow? | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=lRBfak_nlHM",
+      "published": "2026-12-10T02:30:33.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nWhy Is Private Coal Mining in India Still Slow?\nIndia opened coal mining to private companies in June 2020 to increase domestic coal production and reduce dependence on imports. The idea was to allow any eligible company to bid for coal blocks and sell coal to any buyer, without having to own a power plant or steel factory.\nHowever, six years later, the results have been slower than expected. The government has allotted 132 coal blocks to private companies, but only 15 are currently producing coal. S…",
+      "thumbnail": "https://i1.ytimg.com/vi/lRBfak_nlHM/hqdefault.jpg",
+      "firstSeen": "2026-12-10T05:52:39.445Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=gou9lkzHaC0",
       "platform": "youtube",
       "group": "Markets",
@@ -25467,11 +25491,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-27T00:04:59.521Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-11-27T10:29:17.181Z",
       "added": 3,
       "errors": 3
@@ -25765,6 +25784,11 @@
       "at": "2026-12-10T02:34:54.407Z",
       "added": 1,
       "errors": 3
+    },
+    {
+      "at": "2026-12-10T06:00:17.256Z",
+      "added": 2,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25889,5 +25913,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-10T02:34:54.407Z"
+  "lastRun": "2026-12-10T06:00:17.256Z"
 }
