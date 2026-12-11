@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=eFcuA5LXDWU",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Atomberg goes public, still only-fan company | Why India needs China’s paper | The Daily Brief #608",
+      "link": "https://www.youtube.com/watch?v=eFcuA5LXDWU",
+      "published": "2026-12-11T01:30:34.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n1. Atomberg’s IPO: Can It Make Money Beyond Fans?\nAtomberg, best known for its energy-efficient BLDC ceiling fans, is preparing to go public with an IPO worth around ₹1,330 crore. While its fan business has built a strong brand and generates profits, the company has struggled to become profitable overall.\nThe story looks at Atomberg’s expansion into kitchen appli…",
+      "thumbnail": "https://i2.ytimg.com/vi/eFcuA5LXDWU/hqdefault.jpg",
+      "firstSeen": "2026-12-11T01:52:36.416Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=VEuPM6gReP8",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -25563,11 +25575,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-27T18:31:07.203Z",
-      "added": 1,
-      "errors": 3
-    },
-    {
       "at": "2026-11-27T20:50:04.270Z",
       "added": 0,
       "errors": 4
@@ -25861,6 +25868,11 @@
       "at": "2026-12-10T21:13:02.622Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-11T02:00:24.715Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -25985,5 +25997,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-10T21:13:02.622Z"
+  "lastRun": "2026-12-11T02:00:24.714Z"
 }
