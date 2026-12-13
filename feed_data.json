@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=dhz9NWjroek",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 14 December 2026, Monday",
+      "link": "https://www.youtube.com/watch?v=dhz9NWjroek",
+      "published": "2026-12-13T14:10:26.000Z",
+      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
+      "thumbnail": "https://i1.ytimg.com/vi/dhz9NWjroek/hqdefault.jpg",
+      "firstSeen": "2026-12-13T15:19:09.814Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/5TfISYLm_q8",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Subtext (YouTube)",
+      "title": "Why does India have almost no big satellite makers?",
+      "link": "https://www.youtube.com/shorts/5TfISYLm_q8",
+      "published": "2026-12-13T12:30:18.000Z",
+      "summary": "When people talk about India's space economy, they often overlook a key gap: while tiny 2 kg to 5 kg CubeSats get plenty of attention, India barely builds larger, 150 kg to 300 kg commercial satellites.\n\nSetting up a facility to build 20 heavy satellites a year is a big first step, though scaling to hundreds will require stronger demand. Until India builds more large satellites, a massive part of the space economy remains untapped. What will it take for Indian startups to scale up heavy satellite manufacturing?\n\n[Space economy, Satellite manufacturing, Indian space startups, Commercial satellites, CubeSats, Space tech India, Aerospace manufacturing, ISRO]",
+      "thumbnail": "https://i2.ytimg.com/vi/5TfISYLm_q8/hqdefault.jpg",
+      "firstSeen": "2026-12-13T15:17:23.330Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=1p2OrEuwg6o",
+      "platform": "youtube",
+      "group": "Rainmatter Foundation",
+      "sourceName": "The Climate Brief (YouTube)",
+      "title": "Pune’s Mobility Crisis: What Got us Here and Is There a Way Out?",
+      "link": "https://www.youtube.com/watch?v=1p2OrEuwg6o",
+      "published": "2026-12-13T11:30:30.000Z",
+      "summary": "When you think about the most congested cities in India, Bengaluru and Hyderabad come to mind first. But what if we told you Pune is actually the second most congested Indian city? In this episode of The Climate Brief, we’re diving into Pune’s insane traffic, why the city has arrived at this point and most importantly, can it ever be fixed? \n\n0:00 - Introduction\n0:38 - Chapter 1: Why Pune is Choked\n2:34 - Chapter 2: How Pune Moves\n\n#pune #punenews #traffic #indiantraffic #trafficcrisis #punetraffic #punemobiliy #puneplanning #maharastranews #climatecrisis #climatechange #climateaction #theclimatebrief",
+      "thumbnail": "https://i2.ytimg.com/vi/1p2OrEuwg6o/hqdefault.jpg",
+      "firstSeen": "2026-12-13T15:21:30.367Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=rWaIwvRO5X0",
       "platform": "youtube",
       "group": "Markets",
@@ -25827,11 +25863,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-30T10:58:26.284Z",
-      "added": 3,
-      "errors": 3
-    },
-    {
       "at": "2026-11-30T17:19:50.195Z",
       "added": 6,
       "errors": 3
@@ -26125,6 +26156,11 @@
       "at": "2026-12-13T06:09:44.310Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-13T15:25:00.122Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26249,5 +26285,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-13T06:09:44.310Z"
+  "lastRun": "2026-12-13T15:25:00.122Z"
 }
