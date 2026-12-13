@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=rWaIwvRO5X0",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "The Fortnightly Show Ep. 5: MTF Boom: Is Leverage Becoming a Risk for Indian Markets?",
+      "link": "https://www.youtube.com/watch?v=rWaIwvRO5X0",
+      "published": "2026-12-13T03:33:59.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPIXG\n\nWelcome to the fifth episode of The Fortnightly Show, a series where we bring together market experts every two weeks to discuss markets, the economy, macroeconomics, geopolitics, and technicals, and how they all fit together.\n\nIn this episode, we are joined by Amit Kumar Gupta (SEBI Registered Research Analyst – INH100009327) and Nooresh Merani (SEBI Registered Research Analyst – INH000008075), with Sandeep Rao (SEBI Registered Research Analyst – INH000013059) as the host.\n\nWe start with the globa…",
+      "thumbnail": "https://i3.ytimg.com/vi/rWaIwvRO5X0/hqdefault.jpg",
+      "firstSeen": "2026-12-13T03:56:48.483Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=ilYAc1kWW_A",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Weekly Tidbits: 13th Dec | PhonePe, Adani, Rare Earth Magnets & India-EU FTA",
+      "link": "https://www.youtube.com/watch?v=ilYAc1kWW_A",
+      "published": "2026-12-13T03:30:24.000Z",
+      "summary": "Welcome to Weekly Tidbits by Markets by Zerodha!\nThis week, we cover 11 important developments across Company, Industry, Economy and Global (CIEG) segments, along with an update on climate change.\nFrom PhonePe reporting its first consolidated profit and Adani securing funding for the Dharavi redevelopment project to India's first rare earth magnet manufacturing facility and the India-EU Free Trade Agreement, here's what happened across businesses, industries and global markets this week.\n\n00:00 Intro\nC – Company\n00:30 PhonePe reports its first consolidated profit ahead of its planned IPO.\n01:12 Adani secures a ₹5,000 crore HUDCO loan for the first phase of the Dharavi redevelopment project.…",
+      "thumbnail": "https://i2.ytimg.com/vi/ilYAc1kWW_A/hqdefault.jpg",
+      "firstSeen": "2026-12-13T03:56:48.744Z"
+    },
+    {
       "id": "https://www.youtube.com/shorts/WiFs2aGHnJI",
       "platform": "youtube",
       "group": "Rainmatter Foundation",
@@ -25803,11 +25827,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-29T20:05:06.601Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-11-29T22:21:20.607Z",
       "added": 0,
       "errors": 3
@@ -26101,6 +26120,11 @@
       "at": "2026-12-13T00:34:52.697Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-13T04:04:42.271Z",
+      "added": 2,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26225,5 +26249,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-13T00:34:52.697Z"
+  "lastRun": "2026-12-13T04:04:42.271Z"
 }
