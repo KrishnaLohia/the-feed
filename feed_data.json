@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=CltB161Zz20",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Tata Sons listing: A battle over ownership, power and control | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=CltB161Zz20",
+      "published": "2026-12-14T02:30:10.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nTata Sons Listing: The Battle Over Tata Group’s Future\nTata Sons, the holding company of the Tata Group, is preparing to list on the stock market after years of resisting regulatory pressure from the RBI. But this decision is about much more than just a public listing. It has exposed deeper disagreements between Tata Trusts chairman Noel Tata and Tata Sons chairman N Chandrasekaran over the group's ownership structure, capital allocation and future direction.\nThe RBI wants Tata Sons to list because i…",
+      "thumbnail": "https://i4.ytimg.com/vi/CltB161Zz20/hqdefault.jpg",
+      "firstSeen": "2026-12-14T03:18:49.560Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/indias-biggest-aluminium-maker-is",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "India's biggest aluminium maker is down to a day's bauxite",
+      "link": "https://thedailybrief.zerodha.com/p/indias-biggest-aluminium-maker-is",
+      "published": "2026-12-14T01:43:27.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. India’s biggest aluminium maker is down to a day’s bauxite: Vedanta’s Odisha refinery is down to barely a day’s stock of bauxite after state miner OMC cut daily shipments by nearly 78%.…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!5w9F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b70a461-e4fa-4f1f-88ec-cc156e96f86b_338x107.png",
+      "firstSeen": "2026-12-14T03:18:50.616Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=P-pns6l4TqQ",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Vedanta’s bauxite supply is under threat | Why India is growing less cotton | The Daily Brief #609",
+      "link": "https://www.youtube.com/watch?v=P-pns6l4TqQ",
+      "published": "2026-12-14T01:30:22.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n1. Vedanta’s bauxite supply is under threat\nWhy Vedanta’s aluminium business is running short of bauxite\nVedanta’s Lanjigarh alumina refinery in Odisha is facing a serious bauxite shortage after the Odisha Mining Corporation (OMC) sharply reduced supplies amid a dispute over pricing. With the refinery heavily dependent on external suppliers, the dispute exposes a…",
+      "thumbnail": "https://i1.ytimg.com/vi/P-pns6l4TqQ/hqdefault.jpg",
+      "firstSeen": "2026-12-14T03:18:48.678Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=dhz9NWjroek",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -25863,11 +25899,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-01T01:15:48.632Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-12-01T06:07:06.874Z",
       "added": 3,
       "errors": 3
@@ -26161,6 +26192,11 @@
       "at": "2026-12-14T00:09:38.943Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-14T03:26:46.154Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26285,5 +26321,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-14T00:09:38.943Z"
+  "lastRun": "2026-12-14T03:26:46.154Z"
 }
