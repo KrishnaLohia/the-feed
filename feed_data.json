@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=qBatb9cQmHE",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Understanding Atomberg’s business and IPO | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=qBatb9cQmHE",
+      "published": "2026-12-15T02:30:21.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nAtomberg’s IPO: Can It Grow Beyond Fans?\nAtomberg built its brand by selling energy-efficient BLDC ceiling fans that consume significantly less electricity than regular fans. After establishing itself in the premium fan market, the 14-year-old company is now expanding into kitchen appliances and manufacturing motors and electronic components for other brands.\nBut while its fan business is profitable, its newer businesses are still making losses. The company has also never reported an overall annual p…",
+      "thumbnail": "https://i2.ytimg.com/vi/qBatb9cQmHE/hqdefault.jpg",
+      "firstSeen": "2026-12-15T09:31:13.155Z"
+    },
+    {
       "id": "https://thedailybrief.zerodha.com/p/do-ftas-deliver-what-they-promise",
       "platform": "substack",
       "group": "Markets",
@@ -26019,11 +26031,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-02T10:17:34.021Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-12-02T13:19:22.048Z",
       "added": 6,
       "errors": 3
@@ -26317,6 +26324,11 @@
       "at": "2026-12-15T05:40:16.211Z",
       "added": 2,
       "errors": 9
+    },
+    {
+      "at": "2026-12-15T09:39:09.073Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26441,5 +26453,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-15T05:40:16.211Z"
+  "lastRun": "2026-12-15T09:39:09.073Z"
 }
