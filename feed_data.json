@@ -1,11 +1,71 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/shorts/uQDmE0SEABw",
+      "platform": "youtube",
+      "group": "Rainmatter Foundation",
+      "sourceName": "The Climate Brief (YouTube)",
+      "title": "How Ahmedabad’s Law Garden TRANSFORMS On Sundays",
+      "link": "https://www.youtube.com/shorts/uQDmE0SEABw",
+      "published": "2026-12-15T19:57:21.000Z",
+      "summary": "Watch the full video on our channel!\n\n#carfree #indiancities #bengaluru #chennai #ahmedabad #carfreestreet #pedestrianfriendly #bestinindia #indianews #climateaction #climatecrisis #climatebrief #cars #airpollution",
+      "thumbnail": "https://i2.ytimg.com/vi/uQDmE0SEABw/hqdefault.jpg",
+      "firstSeen": "2026-12-15T21:04:49.607Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=DKt2UwkN1YM",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 16 December 2026, Wednesday",
+      "link": "https://www.youtube.com/watch?v=DKt2UwkN1YM",
+      "published": "2026-12-15T19:34:25.000Z",
+      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
+      "thumbnail": "https://i1.ytimg.com/vi/DKt2UwkN1YM/hqdefault.jpg",
+      "firstSeen": "2026-12-15T21:02:22.653Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/ZuaqBD_EpQY",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "We Tested: Limited Downside NIFTY Strategy | Backtest Ep. 11",
+      "link": "https://www.youtube.com/shorts/ZuaqBD_EpQY",
+      "published": "2026-12-15T14:37:58.000Z",
+      "summary": "",
+      "thumbnail": "https://i3.ytimg.com/vi/ZuaqBD_EpQY/hqdefault.jpg",
+      "firstSeen": "2026-12-15T21:00:28.892Z"
+    },
+    {
+      "id": "https://aftermarketreport.zerodha.com/p/sustaining-above-26000-continues",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Aftermarket Report",
+      "title": "Sustaining above 26,000 continues to remain elusive for Nifty despite interim US agreement",
+      "link": "https://aftermarketreport.zerodha.com/p/sustaining-above-26000-continues",
+      "published": "2026-12-15T14:30:34.000Z",
+      "summary": "Welcome to Aftermarket Report, a newsletter where we do a quick daily wrap-up of what happened in the markets, both in India and globally. Markets Today The Nifty opened at 26,017, 0.33% above Monday’s close of 25,931.50, the morning after India and the US signed an interim trade agreement. It touched its day’s high of 26,050 in the first few minutes and then gave the gain away, sliding to its day’s low of 25,815 by about 9:55 AM. A steady recovery through the middle of the session took it back to about 25,995 by 1:20 PM, but the index drifted lower through the afternoon. The Nifty’s last five-minute reading before 3:30 PM was about 25,930, but the official close after the closing auction w…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!WsPa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1cd928f1-6bd1-47e5-9554-4931fcc70a79_1456x971.webp",
+      "firstSeen": "2026-12-15T21:00:30.118Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/ybqV2FI72tI",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Subtext (YouTube)",
+      "title": "Why don't Indian drug firms invent new medicines",
+      "link": "https://www.youtube.com/shorts/ybqV2FI72tI",
+      "published": "2026-12-15T12:30:22.000Z",
+      "summary": "For decades, looser patent rules allowed Indian pharma companies to study existing medicines, reverse-engineer their formulas, and find cheaper, better ways to manufacture them. Because those drugs were already proven in global markets, there was very little risk—and Indian firms became world leaders at producing affordable generics.\n\nInventing brand-new medicines from scratch is a completely different game. It requires massive upfront spending, carries high scientific and market risk, and takes years before any returns show up—if they ever do. To make that shift, Indian drugmakers will have to rebuild their teams and learn how to navigate deep uncertainty. Do you think Indian pharma compan…",
+      "thumbnail": "https://i2.ytimg.com/vi/ybqV2FI72tI/hqdefault.jpg",
+      "firstSeen": "2026-12-15T21:00:29.735Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=12mtWWDbfA4",
       "platform": "youtube",
       "group": "Zerodha Online",
       "sourceName": "Zerodha Online (YouTube)",
-      "title": "MTF updates on Zerodha: What has changed?",
+      "title": "MTF updates on Zerodha: What's new?",
       "link": "https://www.youtube.com/watch?v=12mtWWDbfA4",
       "published": "2026-12-15T12:00:37.000Z",
       "summary": "In this video, you will learn about the latest updates to the Margin Trading Facility (MTF) on Zerodha, including instant activation, a dedicated P&L report, and improved short delivery handling.\n\nIf you trade using MTF to take larger delivery positions, earlier processes required extra setup like DDPI or POA, and tracking net returns after borrowing interest was tricky alongside regular investments. We have introduced several updates to remove friction from your investing workflow. In this walkthrough, we explain how you can start trading instantly without DDPI or POA, track your net MTF profit and loss with borrowing costs on Kite and Console, and how short deliveries are handled.\n\nOpen a…",
@@ -26043,11 +26103,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-02T23:45:25.491Z",
-      "added": 4,
-      "errors": 3
-    },
-    {
       "at": "2026-12-03T05:29:02.421Z",
       "added": 3,
       "errors": 3
@@ -26341,6 +26396,11 @@
       "at": "2026-12-15T12:16:08.630Z",
       "added": 1,
       "errors": 3
+    },
+    {
+      "at": "2026-12-15T21:08:28.078Z",
+      "added": 5,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26465,5 +26525,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-15T12:16:08.630Z"
+  "lastRun": "2026-12-15T21:08:28.078Z"
 }
