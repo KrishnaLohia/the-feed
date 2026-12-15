@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "https://thedailybrief.zerodha.com/p/do-ftas-deliver-what-they-promise",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "Do FTAs deliver what they promise?",
+      "link": "https://thedailybrief.zerodha.com/p/do-ftas-deliver-what-they-promise",
+      "published": "2026-12-15T02:04:42.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. Do FTAs deliver what they promise: India and Canada just wrapped up a trade deal scrapping duties on nearly 98% of tariff lines, adding to recent pacts with the UK and EU. Yet only 20%…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!5w9F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b70a461-e4fa-4f1f-88ec-cc156e96f86b_338x107.png",
+      "firstSeen": "2026-12-15T05:32:23.345Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=dKkoc_5XPfc",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Do India's free trade deals work? | The risks of AI in banking | The Daily Brief #610",
+      "link": "https://www.youtube.com/watch?v=dKkoc_5XPfc",
+      "published": "2026-12-15T01:30:32.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n1. Do India's Free Trade Agreements Deliver on Their Promise?\nIndia has signed several free trade agreements (FTAs) with countries and regions such as the UAE, Australia, the UK and the EU. These deals promise lower tariffs and greater exports, but are Indian businesses actually benefiting from them?\nDespite the potential savings, only 20–30% of eligible Indian e…",
+      "thumbnail": "https://i1.ytimg.com/vi/dKkoc_5XPfc/hqdefault.jpg",
+      "firstSeen": "2026-12-15T05:32:22.612Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=Oos4hfedS08",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -25995,11 +26019,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-02T06:10:23.094Z",
-      "added": 3,
-      "errors": 3
-    },
-    {
       "at": "2026-12-02T10:17:34.021Z",
       "added": 0,
       "errors": 3
@@ -26293,6 +26312,11 @@
       "at": "2026-12-14T23:09:03.303Z",
       "added": 0,
       "errors": 0
+    },
+    {
+      "at": "2026-12-15T05:40:16.211Z",
+      "added": 2,
+      "errors": 9
     }
   ],
   "directSources": [
@@ -26417,5 +26441,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-14T23:09:03.303Z"
+  "lastRun": "2026-12-15T05:40:16.211Z"
 }
