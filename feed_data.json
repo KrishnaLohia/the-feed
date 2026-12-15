@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=12mtWWDbfA4",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "MTF updates on Zerodha: What has changed?",
+      "link": "https://www.youtube.com/watch?v=12mtWWDbfA4",
+      "published": "2026-12-15T12:00:37.000Z",
+      "summary": "In this video, you will learn about the latest updates to the Margin Trading Facility (MTF) on Zerodha, including instant activation, a dedicated P&L report, and improved short delivery handling.\n\nIf you trade using MTF to take larger delivery positions, earlier processes required extra setup like DDPI or POA, and tracking net returns after borrowing interest was tricky alongside regular investments. We have introduced several updates to remove friction from your investing workflow. In this walkthrough, we explain how you can start trading instantly without DDPI or POA, track your net MTF profit and loss with borrowing costs on Kite and Console, and how short deliveries are handled.\n\nOpen a…",
+      "thumbnail": "https://i2.ytimg.com/vi/12mtWWDbfA4/hqdefault.jpg",
+      "firstSeen": "2026-12-15T12:10:11.259Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=qBatb9cQmHE",
       "platform": "youtube",
       "group": "Markets",
@@ -26031,11 +26043,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-02T13:19:22.048Z",
-      "added": 6,
-      "errors": 3
-    },
-    {
       "at": "2026-12-02T23:45:25.491Z",
       "added": 4,
       "errors": 3
@@ -26329,6 +26336,11 @@
       "at": "2026-12-15T09:39:09.073Z",
       "added": 1,
       "errors": 3
+    },
+    {
+      "at": "2026-12-15T12:16:08.630Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26453,5 +26465,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-15T09:39:09.073Z"
+  "lastRun": "2026-12-15T12:16:08.630Z"
 }
