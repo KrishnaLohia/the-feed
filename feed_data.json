@@ -109,6 +109,18 @@
       "firstSeen": "2026-12-15T12:10:11.259Z"
     },
     {
+      "id": "https://subtextbyzerodha.substack.com/p/what-were-reading-32",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Subtext (Substack)",
+      "title": "What we’re reading #32",
+      "link": "https://subtextbyzerodha.substack.com/p/what-were-reading-32",
+      "published": "2026-12-15T06:47:41.000Z",
+      "summary": "Hello there, hope you’ve had a great couple of weeks! For our regular readers, we apologize for missing last week, and we’ll be publishing again on Saturday. For those new here: we at Markets like to read widely, and weirdly, and then eat people’s heads about our newest preoccupations. Some people seem to like the links we send them (even though more people let our recommendations sit, unread, in their Whatsapp chats). And so, we thought we’d start sharing them with the wider world. If this is the sort of stuff you like chatting about, come catch us at our weekly book club. More on that at the end! We’re always hungry for more links by the way. If there’s anything that you want the world to…",
+      "thumbnail": "https://substack-post-media.s3.amazonaws.com/public/images/ee3885e7-509d-4ea8-8455-9fb2c8c2e21b_1536x1024.png",
+      "firstSeen": "2026-12-16T07:26:17.801Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=qBatb9cQmHE",
       "platform": "youtube",
       "group": "Markets",
@@ -26139,11 +26151,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-03T17:33:07.518Z",
-      "added": 2,
-      "errors": 3
-    },
-    {
       "at": "2026-12-04T02:51:22.415Z",
       "added": 3,
       "errors": 0
@@ -26437,6 +26444,11 @@
       "at": "2026-12-16T05:43:13.786Z",
       "added": 0,
       "errors": 10
+    },
+    {
+      "at": "2026-12-16T07:34:13.603Z",
+      "added": 1,
+      "errors": 10
     }
   ],
   "directSources": [
@@ -26561,5 +26573,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-16T05:43:13.786Z"
+  "lastRun": "2026-12-16T07:34:13.603Z"
 }
