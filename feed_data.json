@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=N0NfzF5aROI",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 17 December 2026, Thursday",
+      "link": "https://www.youtube.com/watch?v=N0NfzF5aROI",
+      "published": "2026-12-16T19:35:20.000Z",
+      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
+      "thumbnail": "https://i3.ytimg.com/vi/N0NfzF5aROI/hqdefault.jpg",
+      "firstSeen": "2026-12-16T16:12:03.892Z"
+    },
+    {
       "id": "https://www.youtube.com/shorts/9B_LSsxNv3o",
       "platform": "youtube",
       "group": "Rainmatter Foundation",
@@ -71,18 +83,6 @@
       "summary": "Welcome to the 112th edition of The Chatter — a newsletter where we dig through what India’s biggest companies are saying and bring you the most interesting bits of insight, whether about the business, its sector, or the wider economy. We read every major Indian earnings call and listen to the interviews so you don’t have to. We’re always eager to improve—please share your ideas on how else we can innovate “The Chatter” format to better serve your needs. Check out Concall Monitor Hi, I’m Shahid , and I work on The Chatter. From Nykaa’s quick commerce strategy and Carlsberg’s IPO and beer market expansion plans to Hero Motor’s export-led growth , there’s plenty to unpack. This edition featur…",
       "thumbnail": "https://substackcdn.com/image/fetch/$s_!-o6t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ca1bcd8-c97f-4bf6-b8cf-c45fa500c7d7_2400x1350.png",
       "firstSeen": "2026-12-16T16:10:15.586Z"
-    },
-    {
-      "id": "https://www.youtube.com/watch?v=N0NfzF5aROI",
-      "platform": "youtube",
-      "group": "Zerodha Online",
-      "sourceName": "Zerodha Online (YouTube)",
-      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 17 December 2026, Thursday",
-      "link": "https://www.youtube.com/watch?v=N0NfzF5aROI",
-      "published": "2026-12-16T13:14:36.000Z",
-      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
-      "thumbnail": "https://i3.ytimg.com/vi/N0NfzF5aROI/hqdefault.jpg",
-      "firstSeen": "2026-12-16T16:12:03.892Z"
     },
     {
       "id": "https://www.youtube.com/shorts/4n087vLKlic",
@@ -26247,11 +26247,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-04T20:28:13.766Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-12-04T22:48:23.006Z",
       "added": 0,
       "errors": 3
@@ -26545,6 +26540,11 @@
       "at": "2026-12-16T19:12:18.431Z",
       "added": 1,
       "errors": 3
+    },
+    {
+      "at": "2026-12-16T20:55:38.570Z",
+      "added": 0,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26669,5 +26669,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-16T19:12:18.431Z"
+  "lastRun": "2026-12-16T20:55:38.570Z"
 }
