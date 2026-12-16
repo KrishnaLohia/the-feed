@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/shorts/9B_LSsxNv3o",
+      "platform": "youtube",
+      "group": "Rainmatter Foundation",
+      "sourceName": "The Climate Brief (YouTube)",
+      "title": "Does India Have Too MANY Cars?",
+      "link": "https://www.youtube.com/shorts/9B_LSsxNv3o",
+      "published": "2026-12-16T18:02:45.000Z",
+      "summary": "Watch the full video on our channel!\n\n#carfree #indiancities #bengaluru #chennai #ahmedabad #carfreestreet #pedestrianfriendly #bestinindia #indianews #climateaction #climatecrisis #climatebrief #cars #airpollution",
+      "thumbnail": "https://i2.ytimg.com/vi/9B_LSsxNv3o/hqdefault.jpg",
+      "firstSeen": "2026-12-16T19:08:44.709Z"
+    },
+    {
       "id": "https://aftermarketreport.zerodha.com/p/psu-banks-and-it-lead-the-sell-off",
       "platform": "substack",
       "group": "Markets",
@@ -26235,11 +26247,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-04T17:26:04.903Z",
-      "added": 8,
-      "errors": 3
-    },
-    {
       "at": "2026-12-04T20:28:13.766Z",
       "added": 0,
       "errors": 3
@@ -26533,6 +26540,11 @@
       "at": "2026-12-16T16:17:54.172Z",
       "added": 6,
       "errors": 3
+    },
+    {
+      "at": "2026-12-16T19:12:18.431Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26657,5 +26669,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-16T16:17:54.172Z"
+  "lastRun": "2026-12-16T19:12:18.431Z"
 }
