@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/shorts/4n087vLKlic",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Subtext (YouTube)",
+      "title": "If the owners are selling, why are you buying the IPO?",
+      "link": "https://www.youtube.com/shorts/4n087vLKlic",
+      "published": "2026-12-16T12:30:11.000Z",
+      "summary": "When a company goes public, its top executives—from senior VPs all the way up to the CEO—know every detail about how the business actually runs and what its future looks like. As an outside investor, you know almost nothing compared to them.\n\nRaising fresh money to grow the business is fine, but many IPOs are driven by an Offer for Sale, where well-paid insiders sell their own shares just to cash out. They are not selling because they are desperate for money—and if they truly believed the stock would keep growing strongly, they would not be selling it to you. Do you check whether an IPO is raising money for growth or just letting insiders exit?\n\n[IPO investing, Offer for Sale, Stock market…",
+      "thumbnail": "https://i1.ytimg.com/vi/4n087vLKlic/hqdefault.jpg",
+      "firstSeen": "2026-12-16T13:01:15.989Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=RbLa2aF76pk",
       "platform": "youtube",
       "group": "Markets",
@@ -377,7 +389,7 @@
       "platform": "youtube",
       "group": "Zero1",
       "sourceName": "Zero1 by Zerodha (YouTube)",
-      "title": "Large, Mid & Small Cap: Why Choose Just One?🤔",
+      "title": "Can't Decide Between Large, Mid & Small Caps?🤔",
       "link": "https://www.youtube.com/shorts/m95n4SkB6do",
       "published": "2026-12-12T12:30:29.000Z",
       "summary": "Every year, the Indian stock market sees one of the market caps emerge as the winner.\n\nThis year, small caps have delivered higher returns. But does that mean they will perform the same way next year?\n\nData suggests NO. Every year, one of the three categories emerges as the winner, with no clear identifiable pattern.\n\nA smarter choice as an investor could be to adopt a Multi-cap Strategy.\n\nWhile taking a concentrated bet on a single market cap increases your risk and may concentrate your investments in certain sectors, a multi-cap strategy gives you exposure to large, mid and small caps, along with different sectors.\n\nSo, if you want to diversify, look at the funds available, understand whe…",
@@ -725,7 +737,7 @@
       "platform": "youtube",
       "group": "Markets",
       "sourceName": "In The Money (YouTube)",
-      "title": "Why Do Interest Rates Matter for Stock Market Investors? | Part 1 | The Long & The Short Ep. 61",
+      "title": "Why Do Interest Rates Matter for Stock Market Investors? | Part 1 | The Long & The Short Ep. 62",
       "link": "https://www.youtube.com/watch?v=bvyUbSj0Bmg",
       "published": "2026-12-09T14:30:27.000Z",
       "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPIXG\n\nDo rate cuts really lift the stock market, and do rate hikes really pull it down? And if they do, is there something traders and investors can actually use?\n\nIn this episode of The Long & The Short, we explore where the idea that interest rates drive stock markets comes from, and how it has been studied over the last 60 years. We start with the basics: what an interest rate is, what the repo rate is and how it works, and how a change in the repo rate travels through to loans, EMIs and deposits.\n\nWe…",
@@ -953,7 +965,7 @@
       "platform": "youtube",
       "group": "Zero1",
       "sourceName": "Zero1 by Zerodha (YouTube)",
-      "title": "Buying Gold? Don't Make This Costly Mistake!🤔",
+      "title": "Is This the Right Time to Invest in Gold? 🪙🤔",
       "link": "https://www.youtube.com/shorts/VRFYL1_eI0w",
       "published": "2026-12-08T12:30:03.000Z",
       "summary": "Gold Calculator:\nhttps://zero1byzerodha.com/calculators/gold-investment-calculator?utm_source=youtube&utm_medium=description&utm_campaign=gold_calculator\n\n\nThis is the RIGHT time to Invest in Gold?\n\nGold has fallen about 30% from it’s all time high after a remarkable rally for the last few years.\nJewellery has been the favourite way for Indians to Invest but 1 lakh spent on jewellery almost never gets you 1 lakh worth of Gold.\nMore than 15% of this value goes towards other charges.\n\nWhile buying a gold Jewellery carries priceless emotions, from an Investment perspective other options like Coin/Bar, ETF or Mutual Fundare worth evaluating.\n\nCheckout our calculator to know what makes sense for…",
@@ -26151,11 +26163,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-04T02:51:22.415Z",
-      "added": 3,
-      "errors": 0
-    },
-    {
       "at": "2026-12-04T06:17:00.138Z",
       "added": 1,
       "errors": 3
@@ -26449,6 +26456,11 @@
       "at": "2026-12-16T07:34:13.603Z",
       "added": 1,
       "errors": 10
+    },
+    {
+      "at": "2026-12-16T13:09:03.345Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26573,5 +26585,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-16T07:34:13.603Z"
+  "lastRun": "2026-12-16T13:09:03.345Z"
 }
