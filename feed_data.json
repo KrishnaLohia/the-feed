@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=RbLa2aF76pk",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Why rural India struggles to collect property taxes | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=RbLa2aF76pk",
+      "published": "2026-12-16T02:30:24.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nWhy India's Gram Panchayats Struggle to Raise Money\nIndia has nearly 2.64 lakh gram panchayats responsible for essential village services like drinking water, roads, sanitation and street lighting. Yet, only 10% of their total income comes from their own sources, with the rest depending on government grants. We look at why panchayats struggle to collect taxes, where their money goes, and how the 16th Finance Commission's new funding model aims to improve their financial independence.\n\nWe’ll cover:\n*…",
+      "thumbnail": "https://i3.ytimg.com/vi/RbLa2aF76pk/hqdefault.jpg",
+      "firstSeen": "2026-12-16T03:52:49.160Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/indias-tyre-makers-arent-ready-to",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "India's tyre makers aren't ready to give up imported rubber",
+      "link": "https://thedailybrief.zerodha.com/p/indias-tyre-makers-arent-ready-to",
+      "published": "2026-12-16T01:42:11.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. India’s tyre makers aren’t ready to give up imported rubber A Reliance-SIBUR plant in Jamnagar can make nearly all the halobutyl rubber India’s tubeless tyres need, yet tyre makers keep…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!5w9F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b70a461-e4fa-4f1f-88ec-cc156e96f86b_338x107.png",
+      "firstSeen": "2026-12-16T03:52:49.548Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=pfrlbA8lfCs",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Why India still imports tyre rubber | Banks can now issue new type of bond | The Daily Brief #611",
+      "link": "https://www.youtube.com/watch?v=pfrlbA8lfCs",
+      "published": "2026-12-16T01:30:26.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n1. Why India Still Imports Tyre Rubber\nIndia has started manufacturing halobutyl rubber, a specialised synthetic rubber used in tubeless tyres to prevent air from escaping. Despite having a domestic plant operated by Reliance-SIBUR that can meet nearly all of India's demand, tyre manufacturers continue to import large quantities, mainly from Singapore.\nThe domest…",
+      "thumbnail": "https://i1.ytimg.com/vi/pfrlbA8lfCs/hqdefault.jpg",
+      "firstSeen": "2026-12-16T03:52:48.926Z"
+    },
+    {
       "id": "https://www.youtube.com/shorts/uQDmE0SEABw",
       "platform": "youtube",
       "group": "Rainmatter Foundation",
@@ -26103,11 +26139,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-03T10:41:03.259Z",
-      "added": 4,
-      "errors": 0
-    },
-    {
       "at": "2026-12-03T14:39:06.597Z",
       "added": 4,
       "errors": 3
@@ -26401,6 +26432,11 @@
       "at": "2026-12-16T01:32:14.862Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-16T04:00:36.423Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26525,5 +26561,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-16T01:32:14.862Z"
+  "lastRun": "2026-12-16T04:00:36.423Z"
 }
