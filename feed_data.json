@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=7EWoy9V9SDA",
+      "platform": "youtube",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Online (YouTube)",
+      "title": "NIFTY & BANK NIFTY Analysis for Tomorrow | Stock Market Outlook | 18 December 2026, Friday",
+      "link": "https://www.youtube.com/watch?v=7EWoy9V9SDA",
+      "published": "2026-12-17T13:48:08.000Z",
+      "summary": "Get tomorrow’s NIFTY & BANK NIFTY predictions and the latest stock market analysis with our daily show, Kya Lag Raha Hai Market! We provide expert insights to help you succeed in options trading, covering key topics like candlestick analysis, price action, FII DII data, support and resistance levels, open interest, option chain analysis, trend identification, and risk-reward strategies to boost your trading confidence.\n\nWhether you’re new to option trading or an experienced trader, our daily NIFTY & BANK NIFTY technical analysis will guide you in making smarter trading decisions.\n\nDisclaimer: This content is for educational purposes only and does not provide investment advice or stock tips.…",
+      "thumbnail": "https://i4.ytimg.com/vi/7EWoy9V9SDA/hqdefault.jpg",
+      "firstSeen": "2026-12-17T15:19:59.201Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/g7TJ2kFibGk",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Who pays when a bank bot messes up? Ft.Kulsum",
+      "link": "https://www.youtube.com/shorts/g7TJ2kFibGk",
+      "published": "2026-12-17T13:35:10.000Z",
+      "summary": "",
+      "thumbnail": "https://i4.ytimg.com/vi/g7TJ2kFibGk/hqdefault.jpg",
+      "firstSeen": "2026-12-17T15:18:06.514Z"
+    },
+    {
+      "id": "https://www.youtube.com/shorts/OSO-BHzeiz4",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Subtext (YouTube)",
+      "title": "Does failing a govt exam count like failing a startup?",
+      "link": "https://www.youtube.com/shorts/OSO-BHzeiz4",
+      "published": "2026-12-17T12:30:38.000Z",
+      "summary": "Trying something ambitious and risky—like preparing for civil services—is not bad on its own. The real problem is what happens when it does not work out. If you start a business and fail, you still walk away with practical skills that help you in whatever you do next.\n\nIn places like Silicon Valley, startups actively look to hire former failed founders because going through that journey gives them an edge. For people who spend years preparing for government exams, there is no equivalent off-ramp or career path waiting on the other side if they do not clear it. Do you think government exam prep should carry more value in private-sector hiring?\n\n[Government exams, Civil services prep, UPSC pr…",
+      "thumbnail": "https://i4.ytimg.com/vi/OSO-BHzeiz4/hqdefault.jpg",
+      "firstSeen": "2026-12-17T15:18:07.507Z"
+    },
+    {
       "id": "https://zerodhabulletin.substack.com/p/ipos-open-this-week-14-to-20-december",
       "platform": "substack",
       "group": "Zerodha Online",
@@ -26307,11 +26343,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-05T17:33:21.145Z",
-      "added": 1,
-      "errors": 3
-    },
-    {
       "at": "2026-12-05T20:01:57.353Z",
       "added": 0,
       "errors": 3
@@ -26605,6 +26636,11 @@
       "at": "2026-12-17T11:56:21.278Z",
       "added": 2,
       "errors": 3
+    },
+    {
+      "at": "2026-12-17T15:26:01.826Z",
+      "added": 3,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26729,5 +26765,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-17T11:56:21.278Z"
+  "lastRun": "2026-12-17T15:26:01.826Z"
 }
