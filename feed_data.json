@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "https://zerodhabulletin.substack.com/p/ipos-open-this-week-14-to-20-december",
+      "platform": "substack",
+      "group": "Zerodha Online",
+      "sourceName": "Zerodha Bulletin",
+      "title": "IPOs open this week: 14 to 20 December 2026",
+      "link": "https://zerodhabulletin.substack.com/p/ipos-open-this-week-14-to-20-december",
+      "published": "2026-12-17T06:21:32.000Z",
+      "summary": "Fourteen companies are opening their IPOs for subscription this week: eight mainboard issues and six SME issues. In addition, five companies are scheduled to list across the exchanges: four mainboard issues and one SME issue. You can track live issues, set up reminders for upcoming IPOs, and download offer documents on the Zerodha IPO page , or apply on Kite . Mainboard IPOs Carlsberg India Limited Svatantra Microfin Limited Anjali LabTech Limited NDR InvIT Trust Sillverton Industries Limited Hotel Polo Towers Limited APPL Containers Limited Ujin Pharma Limited SME IPOs Dasra Healthcare Limited Harit Industries Limited Alps Digital Devices Limited Paptech Corp Limited Apar Advertisers Limit…",
+      "thumbnail": "https://substack-post-media.s3.amazonaws.com/public/images/f8f6d201-8b59-4098-929a-aaf381bcefb5_1080x1350.jpeg",
+      "firstSeen": "2026-12-17T07:58:12.808Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/indias-crops-have-an-unbalanced-diet",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "India’s crops have an unbalanced diet",
+      "link": "https://thedailybrief.zerodha.com/p/indias-crops-have-an-unbalanced-diet",
+      "published": "2026-12-17T02:05:39.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. India’s crops have an unbalanced diet: India uses 22% less phosphate and 72% less potash than recommended. But correcting this imbalance is only half the challenge. Here is why feeding…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!5w9F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b70a461-e4fa-4f1f-88ec-cc156e96f86b_338x107.png",
+      "firstSeen": "2026-12-17T07:56:27.443Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=N0NfzF5aROI",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -83,6 +107,18 @@
       "summary": "Welcome to the 112th edition of The Chatter — a newsletter where we dig through what India’s biggest companies are saying and bring you the most interesting bits of insight, whether about the business, its sector, or the wider economy. We read every major Indian earnings call and listen to the interviews so you don’t have to. We’re always eager to improve—please share your ideas on how else we can innovate “The Chatter” format to better serve your needs. Check out Concall Monitor Hi, I’m Shahid , and I work on The Chatter. From Nykaa’s quick commerce strategy and Carlsberg’s IPO and beer market expansion plans to Hero Motor’s export-led growth , there’s plenty to unpack. This edition featur…",
       "thumbnail": "https://substackcdn.com/image/fetch/$s_!-o6t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ca1bcd8-c97f-4bf6-b8cf-c45fa500c7d7_2400x1350.png",
       "firstSeen": "2026-12-16T16:10:15.586Z"
+    },
+    {
+      "id": "https://inthemoneybyzerodha.substack.com/p/the-fortnightly-show-mtf-boom-is",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "In the Money (Substack)",
+      "title": "The Fortnightly Show | MTF Boom: Is leverage becoming a risk for Indian Markets?",
+      "link": "https://inthemoneybyzerodha.substack.com/p/the-fortnightly-show-mtf-boom-is",
+      "published": "2026-12-16T13:19:01.000Z",
+      "summary": "Welcome to the latest edition of The Fortnightly Show, a new series where we bring together market experts every two weeks to discuss markets, the economy, macroeconomics, geopolitics, and technicals — and how they all fit together. In this edition, we are joined by Amit Kumar Gupta (SEBI Registered Research Analyst – INH100009327) and Nooresh Merani (SEBI Registered Research Analyst – INH000008075), with Sandeep Rao (SEBI Registered Research Analyst – INH000013059) as the host. We discuss the global interest rate hike cycle, its implications for foreign investor flows, the rupee, and rate-sensitive sectors. We also explore what history tells us about how equity markets behave during differ…",
+      "thumbnail": "",
+      "firstSeen": "2026-12-17T07:56:27.642Z"
     },
     {
       "id": "https://www.youtube.com/shorts/4n087vLKlic",
@@ -26247,11 +26283,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-05T10:07:16.344Z",
-      "added": 5,
-      "errors": 3
-    },
-    {
       "at": "2026-12-05T14:41:27.429Z",
       "added": 1,
       "errors": 3
@@ -26545,6 +26576,11 @@
       "at": "2026-12-16T22:51:27.760Z",
       "added": 0,
       "errors": 3
+    },
+    {
+      "at": "2026-12-17T08:04:04.685Z",
+      "added": 3,
+      "errors": 7
     }
   ],
   "directSources": [
@@ -26669,5 +26705,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-16T22:51:27.760Z"
+  "lastRun": "2026-12-17T08:04:04.685Z"
 }
