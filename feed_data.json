@@ -13,6 +13,18 @@
       "firstSeen": "2026-12-17T07:58:12.808Z"
     },
     {
+      "id": "https://www.youtube.com/watch?v=xcn89KTS_Dc",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Why India still depends on China for sublimation paper | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=xcn89KTS_Dc",
+      "published": "2026-12-17T02:30:06.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nWhy India Still Depends on China for Sublimation Paper\nIndia's demand for sublimation paper, used to print designs on sports jerseys, T-shirts and other textiles, has grown rapidly with the adoption of digital textile printing. However, Indian manufacturers are struggling to meet the growing demand for thinner paper grades, which are increasingly preferred by textile printers.\nThis gap has been filled by cheap Chinese imports, which have increased over 100 times between FY22 and FY25. Indian manufact…",
+      "thumbnail": "https://i1.ytimg.com/vi/xcn89KTS_Dc/hqdefault.jpg",
+      "firstSeen": "2026-12-17T11:48:44.080Z"
+    },
+    {
       "id": "https://thedailybrief.zerodha.com/p/indias-crops-have-an-unbalanced-diet",
       "platform": "substack",
       "group": "Markets",
@@ -23,6 +35,18 @@
       "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . In today’s edition of The Daily Brief: 1. India’s crops have an unbalanced diet: India uses 22% less phosphate and 72% less potash than recommended. But correcting this imbalance is only half the challenge. Here is why feeding…",
       "thumbnail": "https://substackcdn.com/image/fetch/$s_!5w9F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b70a461-e4fa-4f1f-88ec-cc156e96f86b_338x107.png",
       "firstSeen": "2026-12-17T07:56:27.443Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=KfyDtdxxtnM",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Is India feeding its crops wrong? | The great critical mineral hoard | The Daily Brief #612",
+      "link": "https://www.youtube.com/watch?v=KfyDtdxxtnM",
+      "published": "2026-12-17T01:30:06.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=ZAPVVI\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n\n1. Is India feeding its crops the right nutrients?\nIndia's fertiliser use is heavily skewed towards nitrogen, while crops receive far less phosphorus and potassium than they need. This imbalance, along with declining soil health and poor nutrient absorption, could be affecting crop productivity. We also explore whether biostimulants can help plants use nutrients…",
+      "thumbnail": "https://i4.ytimg.com/vi/KfyDtdxxtnM/hqdefault.jpg",
+      "firstSeen": "2026-12-17T11:48:43.906Z"
     },
     {
       "id": "https://www.youtube.com/watch?v=N0NfzF5aROI",
@@ -26283,11 +26307,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-05T14:41:27.429Z",
-      "added": 1,
-      "errors": 3
-    },
-    {
       "at": "2026-12-05T17:33:21.145Z",
       "added": 1,
       "errors": 3
@@ -26581,6 +26600,11 @@
       "at": "2026-12-17T08:04:04.685Z",
       "added": 3,
       "errors": 7
+    },
+    {
+      "at": "2026-12-17T11:56:21.278Z",
+      "added": 2,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26705,5 +26729,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-17T08:04:04.685Z"
+  "lastRun": "2026-12-17T11:56:21.278Z"
 }
