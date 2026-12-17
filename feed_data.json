@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "https://aftermarketreport.zerodha.com/p/india-and-the-eu-sign-their-trade",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "Aftermarket Report",
+      "title": "India and the EU sign their trade deal; Nifty recovers from early losses to end flat at 25,660",
+      "link": "https://aftermarketreport.zerodha.com/p/india-and-the-eu-sign-their-trade",
+      "published": "2026-12-17T16:15:56.000Z",
+      "summary": "Welcome to Aftermarket Report, a newsletter where we do a quick daily wrap-up of what happened in the markets, both in India and globally. Markets Today The Nifty opened at 25,596, 0.27% below Wednesday’s close of 25,666.70, and slid further in the first hour, touching its day’s low of 25,456. It then spent the rest of the morning climbing back, reaching about 25,650 shortly after noon, and held between roughly 25,595 and 25,665 through the afternoon. It traded above Wednesday’s close only briefly, and its day’s high was 25,679. The Nifty’s last five-minute reading before 3:30 PM was about 25,646, and the official close after the closing auction was 25,660.25, down just 6 points or 0.03%. T…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!C9lU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d696071-b37d-44f4-8052-953ef965b4c9_1456x971.webp",
+      "firstSeen": "2026-12-17T17:40:18.028Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=xm6k_qrnygw",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "In The Money (YouTube)",
+      "title": "Toby Crabel: Is ORB Losing Its Edge? | In The Money by Zerodha Podcast 11 | Teaser",
+      "link": "https://www.youtube.com/watch?v=xm6k_qrnygw",
+      "published": "2026-12-17T15:29:57.000Z",
+      "summary": "Toby Crabel, renowned trader, researcher, and founder of Crabel Capital Management, is best known for his work on Opening Range Breakouts and narrow range patterns like NR4 and NR7. Over more than four decades of short-term systematic trading, he has built one of the few firms in the world that runs short-term strategies at scale, managing around $5 billion for clients.\n\nThe author of the classic Day Trading with Short-Term Price Patterns and Opening Range Breakout, Toby's journey is as fascinating as his research. From watching the ticker in broking offices with his father, to professional tennis, to trading on the floors of Chicago's exchanges and learning from Victor Niederhoffer and Mon…",
+      "thumbnail": "https://i1.ytimg.com/vi/xm6k_qrnygw/hqdefault.jpg",
+      "firstSeen": "2026-12-17T17:40:17.384Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=7EWoy9V9SDA",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -26343,11 +26367,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-05T20:01:57.353Z",
-      "added": 0,
-      "errors": 3
-    },
-    {
       "at": "2026-12-05T22:34:02.784Z",
       "added": 0,
       "errors": 3
@@ -26641,6 +26660,11 @@
       "at": "2026-12-17T15:26:01.826Z",
       "added": 3,
       "errors": 3
+    },
+    {
+      "at": "2026-12-17T17:48:11.829Z",
+      "added": 2,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26765,5 +26789,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-17T15:26:01.826Z"
+  "lastRun": "2026-12-17T17:48:11.829Z"
 }
