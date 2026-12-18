@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=JyxC36N-Xpo",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha Hindi (YouTube)",
+      "title": "Why Indian tyre makers depend on imported rubber | The Daily Brief Hindi",
+      "link": "https://www.youtube.com/watch?v=JyxC36N-Xpo",
+      "published": "2026-12-18T02:30:39.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=A...\n\nWhy Are Indian Tyre Companies Still Importing Halobutyl Rubber?\nIndia's only halobutyl rubber manufacturing plant, a joint venture between Reliance Industries and Russia's SIBUR, is struggling to utilise its full capacity. Despite having enough capacity to meet almost the country's entire demand, the plant continues to face competition from cheaper imports, particularly from Singapore. \nThe story explores why tyre manufacturers like MRF, CEAT and Apollo continue to rely on overseas suppliers, how che…",
+      "thumbnail": "https://i3.ytimg.com/vi/JyxC36N-Xpo/hqdefault.jpg",
+      "firstSeen": "2026-12-18T07:34:39.142Z"
+    },
+    {
+      "id": "https://thedailybrief.zerodha.com/p/why-does-indias-biggest-state-discom",
+      "platform": "substack",
+      "group": "Markets",
+      "sourceName": "The Daily Brief",
+      "title": "Why does India’s biggest state discom want to go public?",
+      "link": "https://thedailybrief.zerodha.com/p/why-does-indias-biggest-state-discom",
+      "published": "2026-12-18T02:04:51.000Z",
+      "summary": "Our goal with The Daily Brief is to simplify the biggest stories in the Indian markets and help you understand what they mean. We won’t just tell you what happened; we’ll tell you why and how too. We do this show in both formats: video and audio. This piece curates the stories that we talk about. You can listen to the podcast on Spotify , Apple Podcasts , or wherever you get your podcasts and watch the videos on YouTube . You can also watch The Daily Brief in Hindi . 1. Why does India’s biggest state discom want to go public? Maharashtra State Electricity Distribution Company (MSEDCL) has filed papers for a ₹10,000 crore IPO, potentially becoming India’s first listed state-owned power distr…",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!5w9F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b70a461-e4fa-4f1f-88ec-cc156e96f86b_338x107.png",
+      "firstSeen": "2026-12-18T07:34:39.489Z"
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=B60zUHdWSsA",
+      "platform": "youtube",
+      "group": "Markets",
+      "sourceName": "Markets by Zerodha (YouTube)",
+      "title": "Will an IPO save India’s biggest state discom? | Why isn't India a gold digger? | The Daily Brief",
+      "link": "https://www.youtube.com/watch?v=B60zUHdWSsA",
+      "published": "2026-12-18T01:30:09.000Z",
+      "summary": "Start your investing journey for free! Open a zero-brokerage Demat and trading account with Zerodha to invest in Stocks, Mutual Funds, ETFs, and Bonds: https://zerodha.com/open-account/?c=Z...\n\nIn today’s episode of The Daily Brief, we take a deep dive into one key story and cover another story shaping Indian and global markets:\n1. Why does India’s biggest state discom want to go public?\nMaharashtra State Electricity Distribution Company (MSEDCL), India’s largest electricity distributor by revenue, has filed draft papers for a ₹10,000 crore IPO. The move comes after Maharashtra shifted its farmer customers and a large part of their debt into a separate government company. While MSEDCL has r…",
+      "thumbnail": "https://i3.ytimg.com/vi/B60zUHdWSsA/hqdefault.jpg",
+      "firstSeen": "2026-12-18T07:34:38.884Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=7EWoy9V9SDA",
       "platform": "youtube",
       "group": "Zerodha Online",
@@ -26379,11 +26415,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-06T09:50:14.248Z",
-      "added": 2,
-      "errors": 3
-    },
-    {
       "at": "2026-12-06T14:41:40.237Z",
       "added": 1,
       "errors": 3
@@ -26677,6 +26708,11 @@
       "at": "2026-12-17T20:01:12.642Z",
       "added": 1,
       "errors": 3
+    },
+    {
+      "at": "2026-12-18T07:42:18.952Z",
+      "added": 3,
+      "errors": 6
     }
   ],
   "directSources": [
@@ -26801,5 +26837,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-17T20:01:12.642Z"
+  "lastRun": "2026-12-18T07:42:18.952Z"
 }
