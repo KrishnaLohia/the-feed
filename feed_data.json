@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=R0MBD86VBbw",
+      "platform": "youtube",
+      "group": "Rainmatter",
+      "sourceName": "Rainmatter (YouTube)",
+      "title": "Why VCs Need a Billion-Dollar Outcome ft. Karthik Reddy (Blume) & Dinesh Pai | How VCs Think",
+      "link": "https://www.youtube.com/watch?v=R0MBD86VBbw",
+      "published": "2026-12-19T07:33:05.000Z",
+      "summary": "Every VC fund is betting on a billion-dollar outcome. Here's what that means for which startups get funded and which shouldn't try.\n\nIn 2011, Karthik Reddy raised Blume Ventures' first fund: $20 million from around 70 investors, after roughly 600 pitches. Back then, a $100 million exit was a reason to celebrate. Today, a VC partner needs to see a billion-dollar outcome before a deal is even worth taking to the investment committee. In this episode of How VCs Think, Karthik and Dinesh Pai of Rainmatter unpack what changed, and what it means for founders raising money in India.\n\nWe talk about how a VC's 10-year clock shapes every decision and contrast it with Rainmatter's patient capital; why…",
+      "thumbnail": "https://i3.ytimg.com/vi/R0MBD86VBbw/hqdefault.jpg",
+      "firstSeen": "2026-12-19T10:57:47.950Z"
+    },
+    {
       "id": "https://www.youtube.com/watch?v=EEg4tAH_xcw",
       "platform": "youtube",
       "group": "Markets",
@@ -32,7 +44,7 @@
       "title": "Weekly Tidbits #18",
       "link": "https://thedailybrief.zerodha.com/p/weekly-tidbits-18",
       "published": "2026-12-19T05:01:06.000Z",
-      "summary": "Hi everyone, I’m Mridula , and welcome to the eighteenth edition of Weekly Tidbits. We read a lot of news that never makes it into a full Daily Brief story. So, each week, we pick some of the best ones and add a little context. We sort them into GEIC: Global, Economy, Industry and Company. Let’s get started! G — Global [1] Japan raises interest rates to their highest level in 31 years The Bank of Japan has raised its benchmark interest rate from 1.25% to 1.5%, the highest since 1995. It’s the third hike this year, and the new rate takes effect on December 21. For decades, Japan kept rates close to zero because prices and wages barely grew. Cheap money was meant to get people borrowing, spen…",
+      "summary": "Hi everyone, I’m Mridula , and welcome to the eighteenth edition of Weekly Tidbits. We read a lot of news that never makes it into a full Daily Brief story. So, each week, we pick some of the best ones and add a little context. We sort them into GEIC: Global, Economy, Industry and Company. Let’s get started! If you prefer watching the video, here’s the link: Ask us anything 🎙️ For our year-end special, the whole Daily Brief team is sitting down together. No research, no script, just us. What do you want to know? About the stories, how we make them, or the people behind them. Drop your questions here or below 👇 G — Global [1] Japan raises interest rates to their highest level in 31 years T…",
       "thumbnail": "https://substackcdn.com/image/fetch/$s_!7l31!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4709c5f7-1967-4835-bf87-42eb83340c02_1536x1024.png",
       "firstSeen": "2026-12-19T07:16:02.304Z"
     },
@@ -26559,11 +26571,6 @@
   },
   "runs": [
     {
-      "at": "2026-12-07T10:56:24.584Z",
-      "added": 5,
-      "errors": 0
-    },
-    {
       "at": "2026-12-07T17:28:18.723Z",
       "added": 7,
       "errors": 3
@@ -26857,6 +26864,11 @@
       "at": "2026-12-19T07:23:55.514Z",
       "added": 5,
       "errors": 3
+    },
+    {
+      "at": "2026-12-19T11:01:57.809Z",
+      "added": 1,
+      "errors": 3
     }
   ],
   "directSources": [
@@ -26981,5 +26993,5 @@
       "url": "https://x.com/Nithin0dha"
     }
   ],
-  "lastRun": "2026-12-19T07:23:55.514Z"
+  "lastRun": "2026-12-19T11:01:57.809Z"
 }
